@@ -263,10 +263,10 @@ describe("pseudoize", () => {
 		assert.deepEqual(unpseudoWords("Bitcoin.com Map", "en-XA", terms), ["Map"]);
 	});
 
-	test("unpseudoWords keeps hex bytes and inline code as written", () => {
+	test("unpseudoWords keeps opcode names and hex bytes as written", () => {
 		assert.deepEqual(
 			unpseudoWords(
-				`OP_WITHIN (0xa5) 0xd4–0xff ${pseudoize("by", "en-XA")} \`bits\``,
+				`OP_WITHIN (0xa5) 0xd4–0xff ${pseudoize("by", "en-XA")}`,
 				"en-XA",
 			),
 			[],
@@ -276,11 +276,9 @@ describe("pseudoize", () => {
 			"by",
 			"bits",
 		]);
-		assert.deepEqual(unpseudoWords("the ` key, then ` menu", "en-XA"), [
-			"the",
-			"key",
-			"then",
-			"menu",
-		]);
+	});
+
+	test("visibleText drops inline code, so the lede's <code> needs no skip", () => {
+		assert.deepEqual(visibleText("<p>by <code>bits</code></p>"), ["by"]);
 	});
 });

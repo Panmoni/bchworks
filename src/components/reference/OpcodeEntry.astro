@@ -14,7 +14,7 @@ import {
 	localizeRecord,
 	type TranslationState,
 } from "~/utils/l10n";
-import { isNoindexOpcode } from "~/utils/opcodes.mjs";
+import { inlineCodeParts, isNoindexOpcode } from "~/utils/opcodes.mjs";
 import type { PageCopy } from "~/utils/pages";
 import { opcodeGroup, opcodeStatus } from "~/utils/reference";
 
@@ -42,12 +42,17 @@ const l = msg(locale);
 const english = locale === DEFAULT_LOCALE;
 // Marks English words on a translated page as a fallback fragment.
 const en = englishData(locale);
-const description = localizeRecord(
-	{ id: entry.id, description: o.description },
-	"opcodes",
-	["description"],
-	locale,
-).description.text;
+// The lede renders its inline code as <code>; plain-text surfaces (meta
+// description, JSON-LD) drop the backticks (PAN-528).
+const ledeParts = inlineCodeParts(
+	localizeRecord(
+		{ id: entry.id, description: o.description },
+		"opcodes",
+		["description"],
+		locale,
+	).description.text,
+);
+const description = ledeParts.join("");
 const toHex = (n: number) => `0x${n.toString(16).padStart(2, "0")}`;
 const hex =
 	o.codeEnd === undefined
@@ -113,6 +118,7 @@ const term = {
   robots={robots}
   translation={translation}
 >
+  <Fragment slot="lede">{ledeParts.map((p, i) => (i % 2 ? <code>{p}</code> : p))}</Fragment>
   <Fragment slot="before">
     <script type="application/ld+json" set:html={JSON.stringify(term)} />
     <dl class="not-prose grid sm:grid-cols-2 gap-4 mb-8">
