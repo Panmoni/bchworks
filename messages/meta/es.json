@@ -714,16 +714,14 @@
 		"reviewer": "George Donnelly"
 	},
 	"utxo_chart_awake_caption": {
-		"sourceHash": "8552becccc734459",
-		"status": "reviewed",
-		"translator": "Claude",
-		"reviewer": "George Donnelly"
+		"sourceHash": "1294c23362d504d5",
+		"status": "machine",
+		"translator": "Claude"
 	},
 	"utxo_table_largest": {
-		"sourceHash": "a7a221ed551e02d8",
-		"status": "reviewed",
-		"translator": "Claude",
-		"reviewer": "George Donnelly"
+		"sourceHash": "63f2ce81e95ade58",
+		"status": "machine",
+		"translator": "Claude"
 	},
 	"utxo_table_latest": {
 		"sourceHash": "b3308ff22cd7bab6",

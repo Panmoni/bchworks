@@ -36,7 +36,10 @@ const BANDS = [
 // An awakening: one transaction spends >= 10 BCH of coins aged >= 3 years.
 const AWAKE_MIN_AGE_DAYS = Math.round(3 * YEAR_DAYS);
 const AWAKE_MIN_SATS = 10 * SAT;
-const AWAKE_KEEP = 300;
+// Kept in the file: the largest of all time plus the newest. Both survive an
+// incremental run: the top N of (kept ∪ new) is the top N of everything.
+const AWAKE_TOP = 200;
+const AWAKE_RECENT = 300;
 // BIP30: these two coinbases re-used earlier coinbase txids and overwrote
 // them, so 2 × 50 BCH left the UTXO set for good. The node counts it; so do we.
 const BIP30 = { 91842: 91812, 91880: 91722 };
@@ -298,5 +301,9 @@ while (cursor.height < target) {
 	}
 }
 
-awakenings = awakenings.slice(-AWAKE_KEEP);
+const keep = new Set([
+	...awakenings.slice(-AWAKE_RECENT),
+	...[...awakenings].sort((a, b) => b.sats - a.sats).slice(0, AWAKE_TOP),
+]);
+awakenings = awakenings.filter((a) => keep.has(a)); // chain order
 await save(tip);

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# USAGE: scripts/ops/utxo-backfill-carson.sh dry-run|start|status|fetch
+# USAGE: scripts/ops/utxo-backfill-carson.sh dry-run|start|rebuild|status|fetch
 #
 # Runs the first UTXO-stats backfill (scripts/utxo-stats.mjs from genesis) on
 # carson, next to its BCHN, against loopback RPC. Run it from this repo on a
@@ -13,6 +13,9 @@
 #            survives a dropped ssh session. The output file carries its own
 #            cursor and is saved every 2 minutes, so `start` after a crash or a
 #            `systemctl stop` continues where it stopped, not from genesis.
+#   rebuild  Deletes carson's copy of the output file, then runs `start`, so
+#            the backfill runs again from genesis. Use it after a change to
+#            what utxo-stats.mjs records, e.g. which awakenings it keeps.
 #   status   Running / failed / finished, the last log lines, and progress.
 #   fetch    Once finished, copies the stats file into src/data/utxo-stats.json.
 #
@@ -149,10 +152,11 @@ dry-run)
 		die "the timing sampler exited non-zero (output above)"
 	say "OK: dry run passed. Next: $0 start"
 	;;
-start)
+rebuild | start)
 	state=$(remote "systemctl is-active $UNIT 2>/dev/null || true")
 	case "$state" in inactive | failed | unknown) ;; *) die "$UNIT is $state on $SSH_HOST: $0 status" ;; esac
 	remote "sudo -n systemctl reset-failed $UNIT 2>/dev/null || true"
+	if [ "$1" = rebuild ]; then remote "sudo -n rm -f $WORK/$OUT $WORK/$OUT.tmp"; fi
 	install_work "$WORK"
 	progress "$WORK"
 	remote "$SYSTEMD_RUN --unit=$UNIT --working-directory=$WORK /bin/sh $WORK/run.sh scripts/utxo-stats.mjs"
@@ -175,5 +179,5 @@ fetch)
 	mv "$OUT.tmp" "$OUT"
 	say "OK: $OUT updated ($(wc -c <"$OUT") bytes)."
 	;;
-*) die "usage: $0 dry-run|start|status|fetch" ;;
+*) die "usage: $0 dry-run|start|rebuild|status|fetch" ;;
 esac
