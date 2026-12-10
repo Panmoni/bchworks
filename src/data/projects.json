@@ -1232,6 +1232,13 @@
 		"status": "verify"
 	},
 	{
+		"id": "guanaco-gua",
+		"title": "Guanaco (GUA)",
+		"description": "Fungible CashToken of Guanaco, a non-custodial DEX on Bitcoin Cash.",
+		"url": "https://www.guanaco.fi/gua",
+		"categories": ["cashtokens:fungible"]
+	},
+	{
 		"id": "guanaco",
 		"title": "Guanaco",
 		"description": "Non-custodial DEX and liquidity protocol on Bitcoin Cash.",
