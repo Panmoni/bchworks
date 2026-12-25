@@ -54,7 +54,7 @@
 		"@biomejs/biome": "^2.5.14",
 		"@iconify-json/flat-color-icons": "^1.2.3",
 		"@iconify-json/tabler": "^1.2.40",
-		"@inlang/paraglide-js": "2.29.3",
+		"@inlang/paraglide-js": "3.5.1",
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.3",
 		"@types/lodash.merge": "^4.6.9",
