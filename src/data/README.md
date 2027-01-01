@@ -22,9 +22,14 @@ All reference data lives in git as Astro content collections
 ## Freshness
 
 Every human-written entry has `verified: YYYY-MM-DD`: the day someone last
-checked it against its `sources`. The `Freshness` badge shows it: green under
-90 days, yellow under a year, pink after. Re-verify an entry by checking it
+checked it against its `sources`. The `Freshness` badge shows it: green
+through day 90, yellow through day 365, pink after. Re-verify an entry by checking it
 and bumping the date. Machine data shows its snapshot time instead.
+
+`pnpm verify:due` lists the entries whose badge is yellow or pink, or turns
+yellow within 14 days, oldest first. Limit it to one group with `--group`, e.g.
+`pnpm verify:due --group opcodes`; `--help` lists the groups. Translations are
+left out: they follow their English entry.
 
 ## Daily refresh
 

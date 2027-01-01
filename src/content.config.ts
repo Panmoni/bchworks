@@ -196,6 +196,7 @@ const GITHUB_REPO = /^[\w.-]+\/[\w.-]+$/;
 
 // Every reference entry carries `verified`: the date a person last checked it
 // against its sources. The Freshness badge ages the entry from that date.
+// List a new dated collection in scripts/verify-due.mjs too.
 const sources = z
 	.array(z.object({ title: z.string(), url: z.string().regex(HTTPS_URL) }))
 	.default([]);
