@@ -2,30 +2,12 @@ import { getCollection } from "astro:content";
 import metrics from "~/data/metrics.json";
 import { count, formatDate, formatNumber, usd } from "~/i18n/format";
 import { m, type msg } from "~/i18n/messages";
+import { freshness } from "~/utils/freshness.mjs";
 
 export { metrics };
 export type ChainId = keyof typeof metrics.chains;
 
-const DAY = 86_400_000;
-
-export type FreshnessLevel = "fresh" | "aging" | "stale";
-
-// Human-checked content: fresh under 90 days, aging under a year, then stale.
-// Machine-refreshed data passes tighter windows (e.g. 2 and 7 days).
-export const freshness = (
-	date: Date | string | null | undefined,
-	freshDays = 90,
-	agingDays = 365,
-	now = Date.now(),
-): { level: FreshnessLevel; days: number } | null => {
-	if (!date) return null;
-	const days = Math.floor((now - new Date(date).getTime()) / DAY);
-	const level =
-		days <= freshDays ? "fresh" : days <= agingDays ? "aging" : "stale";
-	return { level, days };
-};
-
-export { count, formatDate, usd };
+export { count, formatDate, freshness, usd };
 
 // metrics.json holds block times as written: "10 min", "12 s", "~0.4 s", "1 h".
 // The number and unit display in the page locale.
