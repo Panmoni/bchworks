@@ -21,7 +21,7 @@ answer:
 specs:
   chip: The numbers
   title: Bitcoin Cash in figures.
-  intro: Each figure below is one this site checks, and the page beside it shows the working.
+  intro: The figures behind the claims, as they stand today.
   items:
     - label: Typical fee
       figure: ~$0.001
@@ -164,6 +164,9 @@ keep:
   title: The rest of the site.
   intro: Reference, data and people, for when you want to go deeper.
   links:
+    - text: Why Bitcoin Cash?
+      description: The strongest objections to Bitcoin Cash, each answered, contested or conceded. The verdicts are ours, and we say which ones we lose.
+      url: /bitcoin-cash
     - text: Glossary
       description: Plain-English definitions of covenant, CashTokens, BCMR, CashAddr, DSProof and the rest.
       url: /glossary
