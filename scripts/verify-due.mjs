@@ -31,7 +31,7 @@ export const GROUPS = [...DATA_GROUPS, ...CONTENT_GROUPS, "pages"];
 const FRONTMATTER = /^---\r?\n([\s\S]*?)\r?\n---/;
 
 /**
- * Every English entry of the groups, dated or not. Translations sit in
+ * Every original entry of the groups, dated or not. Translations sit in
  * locale subfolders and copy their original's date, so they are not read.
  * @param {string} root the repo root
  * @param {string[]} [groups]
