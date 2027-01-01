@@ -1,0 +1,62 @@
+---
+// A grid of cards that each link to another page of the site. Built for the
+// /what-is-bitcoin-cash pillar page, whose job is to route readers into the
+// cluster pages. The whole card is one <a>, so the action label is a styled
+// span rather than a nested link.
+import { Icon } from "astro-icon/components";
+import type { CopyList } from "~/utils/pages";
+import { getPermalink } from "~/utils/permalinks";
+
+export interface Props {
+	/** Cards: title, description, url, and optionally kicker, icon, action, tone. */
+	items?: CopyList;
+	columns?: 2 | 3;
+}
+
+const { items = [], columns = 3 } = Astro.props;
+
+// Filled cards, as on the home page. A tone also recolours the paragraph.
+const tones: Record<string, string> = {
+	blue: "bg-wb-blue text-white [&_p]:text-white",
+	yellow: "bg-wb-yellow text-on-accent [&_p]:text-on-accent",
+	pink: "bg-wb-pink text-on-accent [&_p]:text-on-accent",
+	green: "bg-wb-green text-on-accent [&_p]:text-on-accent",
+};
+---
+
+{
+  items && (
+    <div
+      class:list={[
+        'grid gap-5',
+        columns === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3',
+      ]}
+    >
+      {items.map(({ kicker, title, description, icon, url, action, tone }) => (
+        <a
+          href={getPermalink(url)}
+          class:list={[
+            'wb-card wb-card-hover p-6 flex flex-col gap-3',
+            tone ? tones[tone] : '',
+          ]}
+        >
+          <div class="flex items-center justify-between gap-3">
+            {kicker && (
+              <span class="font-mono text-xs font-bold uppercase tracking-wider">{kicker}</span>
+            )}
+            {icon && (
+              <span class="grid place-items-center w-11 h-11 shrink-0 rounded-lg border-2 border-line bg-surface text-ink">
+                <Icon name={icon} class="w-6 h-6" />
+              </span>
+            )}
+          </div>
+          <h3 class="font-heading text-2xl font-extrabold tracking-tight leading-tight">{title}</h3>
+          <p class="text-[15px] text-muted">{description}</p>
+          {action && (
+            <span class="mt-auto pt-2 font-bold underline underline-offset-4">{action}</span>
+          )}
+        </a>
+      ))}
+    </div>
+  )
+}

@@ -1,0 +1,180 @@
+---
+// The /what-is-bitcoin-cash pillar page, English or translated. The routes
+// src/pages/what-is-bitcoin-cash.astro and src/pages/[locale]/[page].astro
+// pass the copy. Its job is to answer the question once and route the reader
+// into the cluster pages, so most sections are link cards.
+import LinkCardGrid from "~/components/pages/LinkCardGrid.astro";
+import Freshness from "~/components/reference/Freshness.astro";
+import CallToAction from "~/components/widgets/CallToAction.astro";
+import { getLocale } from "~/i18n/locales";
+import Layout from "~/layouts/PageLayout.astro";
+import type { TranslationState } from "~/utils/l10n";
+import type { PageCopy } from "~/utils/pages";
+import { getPermalink } from "~/utils/permalinks";
+import { faqJsonLd, isoDate } from "~/utils/reference";
+
+// Language of this page's JSON-LD: the route's locale (PAN-380).
+const lang = getLocale(Astro.currentLocale).bcp47;
+
+interface Props {
+	/** The page copy for this locale (src/content/pages/[<locale>/]what-is-bitcoin-cash). */
+	copy: PageCopy;
+	/** Set on a translated page: drives its <TranslationNotice>. */
+	translation?: TranslationState | null;
+}
+
+const { copy, translation = null } = Astro.props;
+const metadata = { ...copy.metadata, ignoreTitleTemplate: true };
+const verified = new Date(copy.verified);
+
+type Spec = { label: string; figure: string; description: string };
+type Link = { text: string; description: string; url: string };
+type Faq = { q: string; a: string };
+
+const specs = copy.specs.items as Spec[];
+const links = copy.keep.links as Link[];
+const faq = copy.faq.items as Faq[];
+
+// The four card sections, in order. The first is the one with two columns.
+const sections = [
+	{ ...copy.how, columns: 2 },
+	copy.useIt,
+	copy.tokens,
+	copy.honest,
+];
+
+const article = {
+	"@context": "https://schema.org",
+	"@type": "Article",
+	inLanguage: lang,
+	headline: metadata.title,
+	description: metadata.description,
+	dateModified: isoDate(verified),
+	author: {
+		"@type": "Organization",
+		name: "BCH Works",
+		url: "https://bchworks.com",
+	},
+	publisher: { "@type": "Organization", name: "BCH Works" },
+};
+const faqLd = faqJsonLd(faq, lang);
+---
+
+<Layout metadata={metadata} translation={translation}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(article)} />
+    {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+  </Fragment>
+
+  <header class="max-w-7xl mx-auto px-4 sm:px-6 pt-10 md:pt-14">
+    <p class="wb-chip mb-4">{copy.hero.chip}</p>
+    <h1 class="font-heading text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-[-0.04em] max-w-4xl">
+      {copy.hero.title}
+    </h1>
+    <p class="mt-4 text-xl text-muted max-w-3xl">{copy.hero.subtitle}</p>
+    <div class="mt-4"><Freshness date={verified} /></div>
+  </header>
+
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+    <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:tracking-tight prose-a:underline">
+      <h2>{copy.answer.title}</h2>
+      {copy.answer.body.map((paragraph: string) => <p set:html={paragraph} />)}
+    </div>
+  </article>
+
+  <section class="px-4 sm:px-6 py-14 md:py-16">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="wb-chip">{copy.specs.chip}</span>
+          <h2 class="mt-3 font-heading text-4xl md:text-6xl font-extrabold leading-none tracking-[-0.04em]">
+            {copy.specs.title}
+          </h2>
+        </div>
+        <p class="text-muted max-w-[44ch]">{copy.specs.intro}</p>
+      </div>
+      <dl class="wb-card overflow-hidden grid gap-[2px] bg-line sm:grid-cols-2 lg:grid-cols-3">
+        {
+          specs.map(({ label, figure, description }) => (
+            <div class="p-6 flex flex-col gap-2 bg-surface">
+              <dt class="font-mono text-xs font-bold uppercase tracking-wider">{label}</dt>
+              <dd class="font-heading text-4xl font-extrabold tracking-[-0.04em] tabular-nums">{figure}</dd>
+              <dd class="text-muted text-[15px]">{description}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  {
+    sections.map(({ chip, title, intro, items, columns }) => (
+      <section class="px-4 sm:px-6 py-14 md:py-16">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
+            <div>
+              <span class="wb-chip">{chip}</span>
+              <h2 class="mt-3 font-heading text-4xl md:text-6xl font-extrabold leading-none tracking-[-0.04em]">
+                {title}
+              </h2>
+            </div>
+            <p class="text-muted max-w-[44ch]">{intro}</p>
+          </div>
+          <LinkCardGrid items={items} columns={columns} />
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="px-4 sm:px-6 py-14 md:py-16">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-wrap items-end justify-between gap-5 mb-8">
+        <div>
+          <span class="wb-chip">{copy.keep.chip}</span>
+          <h2 class="mt-3 font-heading text-4xl md:text-6xl font-extrabold leading-none tracking-[-0.04em]">
+            {copy.keep.title}
+          </h2>
+        </div>
+        <p class="text-muted max-w-[44ch]">{copy.keep.intro}</p>
+      </div>
+      <ul class="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+        {
+          links.map(({ text, description, url }) => (
+            <li class="border-t-2 border-line pt-3">
+              <a
+                href={getPermalink(url)}
+                class="font-heading text-xl font-extrabold tracking-tight hover:underline"
+              >
+                {text}
+              </a>
+              <p class="text-muted text-[15px] mt-1">{description}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+    <h2 class="font-heading text-3xl font-extrabold tracking-tight mb-4">{copy.faq.title}</h2>
+    <div class="space-y-3">
+      {
+        faq.map(({ q, a }) => (
+          <details class="wb-card p-4">
+            <summary class="font-bold cursor-pointer">{q}</summary>
+            <p class="mt-2 text-muted">{a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <CallToAction
+    actions={[
+      { variant: 'primary', text: copy.cta.action, href: getPermalink('/onboard') },
+    ]}
+  >
+    <Fragment slot="title">{copy.cta.title}</Fragment>
+    <Fragment slot="subtitle">{copy.cta.subtitle}</Fragment>
+  </CallToAction>
+</Layout>

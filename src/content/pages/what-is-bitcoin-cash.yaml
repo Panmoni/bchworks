@@ -1,0 +1,213 @@
+# Copy for src/pages/what-is-bitcoin-cash.astro.
+metadata:
+  title: "What Is Bitcoin Cash (BCH)? A Plain-English Guide"
+  description: "Bitcoin Cash (BCH) is peer-to-peer electronic cash: a proof-of-work chain that split from Bitcoin in 2017 to keep fees low with bigger blocks."
+
+# Shown under the title. Bump it when the copy changes.
+verified: 2027-01-01
+
+hero:
+  chip: Start here
+  title: What is Bitcoin Cash?
+  subtitle: Bitcoin Cash (BCH) is a proof-of-work cryptocurrency built to be spent. It split from Bitcoin in August 2017 so that everyday payments could stay cheap, and it has shipped a yearly upgrade every May since 2021. This page is the way in.
+
+answer:
+  title: The short answer
+  body:
+    - 'Bitcoin Cash is money on a public ledger that nobody owns. It shares Bitcoin’s history up to August 1, 2017, its 21 million supply and its SHA-256 mining algorithm. That month it split from Bitcoin (BTC) over block size: BCH raised the limit so that fees stay low when the chain is busy.'
+    - 'Fees are postage, not an auction. You pay for the bytes you send, about one satoshi each, so a typical payment costs a fraction of a cent whether you send $1 or $1,000. The payment shows up in the other wallet in seconds, and blocks confirm about every ten minutes.'
+    - 'Since the split it has kept shipping. CashTokens arrived in May 2023, an adaptive block size limit in 2024, higher VM limits and big-number math in 2025, and loops, functions and Pay-to-Script in 2026.'
+
+specs:
+  chip: The numbers
+  title: Bitcoin Cash in figures.
+  intro: Each figure below is one this site checks, and the page beside it shows the working.
+  items:
+    - label: Typical fee
+      figure: ~$0.001
+      description: About one satoshi per byte, paid for the size of the transaction rather than for computation, so it stays flat when blocks fill up.
+    - label: Payment shows up
+      figure: Seconds
+      description: The other wallet sees it right away. Blocks confirm about every ten minutes, so settlement takes minutes rather than seconds.
+    - label: Block size
+      figure: 32 MB+
+      description: The limit grows with sustained demand under the adaptive block size algorithm (ABLA). Today’s blocks use a small fraction of it.
+    - label: Supply
+      figure: 21M
+      description: Fixed, and secured by SHA-256 proof of work. The history is shared with Bitcoin up to the 2017 split.
+    - label: Native tokens
+      figure: 20k+
+      description: More than 20,000 CashToken categories have been minted on chain, with no token contract involved.
+    - label: Upgrades
+      figure: Every May
+      description: One network upgrade a year, each running on the public chipnet testnet for six months first.
+
+how:
+  chip: How it works
+  title: Four things to understand.
+  intro: Everything else on this site builds on these four.
+  items:
+    - kicker: Coins
+      title: Your balance is a pile of coins.
+      description: Bitcoin Cash keeps a set of separate coins rather than one number it edits. Each coin is an output of an earlier transaction that nobody has spent yet, and a wallet balance is only the sum of the coins its keys can open.
+      icon: tabler:coin
+      url: /what-is-a-utxo
+      action: Watch coins get spent
+      tone: green
+    - kicker: Blocks
+      title: Miners write the history.
+      description: Miners gather transactions into blocks about every ten minutes and spend SHA-256 work to make the chain expensive to rewrite. New coins minted as the block reward, plus the fees they collect, are what pays them.
+      icon: tabler:cpu
+      url: /mining
+      action: How mining works
+      tone: blue
+    - kicker: Fees
+      title: You pay postage, not gas.
+      description: A fee is priced per byte, so a busy afternoon costs the same as a quiet one. A normal payment is about 226 bytes, which comes to roughly a tenth of a cent.
+      icon: tabler:mail-dollar
+      url: /spend
+      action: Trace one payment
+      tone: yellow
+    - kicker: Contracts
+      title: Bitcoin Script, with the limits lifted.
+      description: Covenants, introspection, big-number math, loops and functions all run on BCH mainnet today. Bitcoin Core (BTC) is still debating several of them, which is why builders test them here.
+      icon: tabler:flask
+      url: /build
+      action: Start building
+      tone: pink
+
+useIt:
+  chip: Use it
+  title: Pick your next step.
+  intro: BCH is only worth anything if you can do something with it. Each of these pages takes you through one job, in order.
+  items:
+    - title: Get a wallet
+      description: Pick an open-source, self-custody wallet, back up the recovery phrase, and send yourself a few cents to learn how it works.
+      icon: tabler:download
+      url: /onboard
+      action: Get started
+    - title: Compare wallets
+      description: Every BCH wallet for Android, iPhone, desktop and hardware, with CashTokens support, custody and last release date listed.
+      icon: tabler:stack-2
+      url: /wallet
+      action: Compare wallets
+    - title: Buy some BCH
+      description: Exchanges, crypto swaps and ATMs, plus what to check before you send money anywhere. Start small while you learn.
+      icon: tabler:currency-bitcoin
+      url: /buy
+      action: Ways to buy
+    - title: Spend it
+      description: Merchants, gift-card shops and services that take BCH, and a trace of one coffee from tap to block.
+      icon: tabler:shopping-cart
+      url: /spend
+      action: Where to spend
+    - title: Accept it
+      description: What a shop needs to take BCH, how double-spend proofs flag fraud attempts, and why there are no chargebacks to fight.
+      icon: tabler:cash-register
+      url: /accept
+      action: Accept BCH
+    - title: Earn it
+      description: Freelance work, tips, bounties, crowdfunding and pay-per-use services, where a fee of about $0.001 makes small payments worth sending.
+      icon: tabler:briefcase
+      url: /earn
+      action: Ways to earn
+
+tokens:
+  chip: Tokens and contracts
+  title: What has been added since the split.
+  intro: BCH is not only a coin. These are the pieces built on top of it.
+  items:
+    - title: CashTokens
+      description: Fungible tokens and NFTs that live inside the coin itself. No token contract, no approve() to drain, and no admin who can pause them.
+      icon: tabler:coins
+      url: /cashtokens
+      action: Read about CashTokens
+    - title: Upgrades
+      description: Every network upgrade from the 2017 fork to May 2027, with what changed and what it enabled.
+      icon: tabler:trending-up
+      url: /upgrades
+      action: See the upgrade record
+    - title: CHIPs
+      description: The public proposals behind each change. Anyone can write one, and it activates only when the ecosystem adopts it.
+      icon: tabler:notebook
+      url: /chips
+      action: Read the proposals
+    - title: Opcodes
+      description: The opcodes BCH Script supports, including the ones Bitcoin Core (BTC) disabled, each with a worked example.
+      icon: tabler:code
+      url: /opcodes
+      action: Browse the opcodes
+
+honest:
+  chip: The honest part
+  title: What BCH does badly.
+  intro: You will hear the weaknesses eventually. Here they are first.
+  items:
+    - title: The risks
+      description: Thin liquidity, no USDT or USDC on the main chain, a small share of SHA-256 hash rate, ten-minute blocks and a fork history. All sourced.
+      icon: tabler:alert-triangle
+      url: /risks
+      action: Read the risks
+    - title: BCH vs the others
+      description: How BCH compares with Bitcoin Core, Ethereum, Solana and the rest, and which chain fits which job. Sometimes it is not BCH.
+      icon: tabler:scale
+      url: /compare
+      action: Compare the chains
+    - title: Is it dead?
+      description: The strongest case that Bitcoin Cash has failed, answered with the upgrade record, the releases and the live numbers.
+      icon: tabler:eye
+      url: /is-bitcoin-cash-dead
+      action: Read the case
+
+keep:
+  chip: Keep reading
+  title: The rest of the site.
+  intro: Reference, data and people, for when you want to go deeper.
+  links:
+    - text: Glossary
+      description: Plain-English definitions of covenant, CashTokens, BCMR, CashAddr, DSProof and the rest.
+      url: /glossary
+    - text: Reference library
+      description: Comparisons, country guides, risk write-ups and reports.
+      url: /reference
+    - text: Directory
+      description: Wallets, merchants, tools and services, health-checked.
+      url: /directory
+    - text: State of BCH
+      description: A monthly report on activity, fees, hash rate and ecosystem health.
+      url: /state-of-bch
+    - text: Country guides
+      description: How to buy, spend, remit and cash out in six countries.
+      url: /guides
+    - text: Blog
+      description: Upgrades, tutorials and ecosystem news, without the hype.
+      url: /blog
+    - text: Support and community
+      description: Chats and forums where BCH users and developers answer questions.
+      url: /support
+    - text: About BCH Works
+      description: Who publishes this site, and how we work.
+      url: /about
+
+faq:
+  title: Questions
+  items:
+    - q: What is Bitcoin Cash in one sentence?
+      a: Bitcoin Cash (BCH) is a peer-to-peer cryptocurrency that shares Bitcoin’s history up to August 1, 2017, and has kept its block size growing since, so that ordinary payments stay cheap.
+    - q: Who created Bitcoin Cash?
+      a: Satoshi Nakamoto published the Bitcoin whitepaper in 2008, and Bitcoin Cash shares that history. In 2017 it split from Bitcoin (BTC) to keep block sizes growing so that everyday payments stay cheap. No company, foundation or treasury runs it.
+    - q: How is BCH different from Bitcoin (BTC)?
+      a: "Same 21 million supply, same SHA-256 proof of work, same early history. BTC chose to be a settlement layer and digital gold. BCH kept the peer-to-peer cash plan: bigger blocks, fees under a cent, and since 2023 native tokens and covenant contracts that BTC is still debating. BTC has far more hash rate, liquidity and attention."
+    - q: What can you do with Bitcoin Cash?
+      a: Send it for about a tenth of a cent, accept it as a merchant, hold it in a wallet you control, mint CashTokens, and run covenants and other Bitcoin Script contracts. You cannot run a single shared smart contract that thousands of people update at once; that is what account-based chains are for.
+    - q: Is Bitcoin Cash private?
+      a: "No. It is a transparent public ledger. Your name is not on it, but addresses can be linked. What BCH does give you is self-custody and censorship resistance: no account, and no one who can freeze your wallet."
+    - q: Is Bitcoin Cash a good investment?
+      a: We don’t give investment advice. BCH’s supply is fixed, but its price is volatile and can fall a long way. Only hold what you can afford to lose, and keep the coins in a wallet you control.
+    - q: Where do I start?
+      a: Get a wallet you control, back up the recovery phrase, and send yourself a few cents. The step-by-step guide takes about five minutes and costs almost nothing.
+
+cta:
+  title: Now go and try it.
+  subtitle: Send yourself a few cents of BCH. It takes minutes, and the fee is under a cent.
+  action: Get a wallet

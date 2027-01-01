@@ -1,0 +1,8 @@
+---
+import WhatIsBitcoinCashPage from "~/components/pages/WhatIsBitcoinCashPage.astro";
+import { getPageCopy } from "~/utils/pages";
+
+const copy = await getPageCopy("what-is-bitcoin-cash");
+---
+
+<WhatIsBitcoinCashPage copy={copy} />

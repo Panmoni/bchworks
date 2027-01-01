@@ -25,6 +25,7 @@ import SupportPage from "./SupportPage.astro";
 import UpgradesIndexPage from "./UpgradesIndexPage.astro";
 import WalletPage from "./WalletPage.astro";
 import WhatIsAUtxoPage from "./WhatIsAUtxoPage.astro";
+import WhatIsBitcoinCashPage from "./WhatIsBitcoinCashPage.astro";
 
 /** Keyed by the URL path under /<locale>/; the copy id is the same unless PAGE_COPY_IDS says otherwise. */
 export const LOCALIZED_PAGES = {
@@ -51,6 +52,7 @@ export const LOCALIZED_PAGES = {
 	upgrades: UpgradesIndexPage,
 	wallet: WalletPage,
 	"what-is-a-utxo": WhatIsAUtxoPage,
+	"what-is-bitcoin-cash": WhatIsBitcoinCashPage,
 };
 
 export type LocalizedPageSlug = keyof typeof LOCALIZED_PAGES;
