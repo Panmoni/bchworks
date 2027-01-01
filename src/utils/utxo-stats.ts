@@ -12,10 +12,13 @@ type Awakening = {
 	since: string;
 	years: number;
 };
+// The age bands scripts/utxo-stats.mjs writes. Its English `label` is for
+// people reading the JSON; the page shows the catalog's utxo_band_* text.
+export type BandId = "lt1m" | "1m1y" | "1y3y" | "3y7y" | "gt7y";
 type Stats = {
 	generatedAt: string | null;
 	source?: { node: string; method: string; confirmations: number };
-	bands: Array<{ id: string; label: string }>;
+	bands: Array<{ id: BandId; label: string }>;
 	verified: {
 		height: number;
 		supplySats: number;
