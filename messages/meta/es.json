@@ -695,6 +695,31 @@
 		"translator": "Claude",
 		"reviewer": "George Donnelly"
 	},
+	"utxo_band_lt1m": {
+		"sourceHash": "2ccb1d719524ac5e",
+		"status": "machine",
+		"translator": "Claude"
+	},
+	"utxo_band_1m1y": {
+		"sourceHash": "731fc4bf00f8c8af",
+		"status": "machine",
+		"translator": "Claude"
+	},
+	"utxo_band_1y3y": {
+		"sourceHash": "87bd8d5b18f39379",
+		"status": "machine",
+		"translator": "Claude"
+	},
+	"utxo_band_3y7y": {
+		"sourceHash": "250a76fb9a6c56ae",
+		"status": "machine",
+		"translator": "Claude"
+	},
+	"utxo_band_gt7y": {
+		"sourceHash": "5a8ef6568e796f84",
+		"status": "machine",
+		"translator": "Claude"
+	},
 	"utxo_chart_cdd_title": {
 		"sourceHash": "03cfc5bb74e8960a",
 		"status": "reviewed",
