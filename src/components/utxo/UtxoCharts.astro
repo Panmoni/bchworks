@@ -8,6 +8,7 @@ import { formatDate, formatNumber } from "~/i18n/format";
 import { m, msg } from "~/i18n/messages";
 import { UTXO_STALE_DAYS, utxoAge, utxoDataAsOf } from "~/utils/utxo-age.mjs";
 import {
+	type BandId,
 	hasStats,
 	recentAwakenings,
 	summary,
@@ -36,7 +37,23 @@ const fmt = (n: number, d = 0) =>
 const compact = (n: number) =>
 	formatNumber(n, l.locale, { notation: "compact", maximumFractionDigits: 1 });
 const old = s ? s.bands[s.bands.length - 1] : null;
-const bandLabels = utxoStats.bands.map((b) => b.label);
+const bandText: Record<BandId, string> = {
+	lt1m: m.utxo_band_lt1m({}, l),
+	"1m1y": m.utxo_band_1m1y({}, l),
+	"1y3y": m.utxo_band_1y3y({}, l),
+	"3y7y": m.utxo_band_3y7y({}, l),
+	gt7y: m.utxo_band_gt7y({}, l),
+};
+const bandLabels = utxoStats.bands.map((b) => {
+	const text = bandText[b.id];
+	if (!text) throw new Error(`utxo-stats.json: no message for band "${b.id}"`);
+	return text;
+});
+// Transaction ids and the node's version string are data, the same in every
+// language: marked translate="no", which the pseudo-locale check skips.
+const [nodeBefore, nodeAfter] = m
+	.utxo_node({ node: "{node}" }, l)
+	.split("{node}");
 // Stale at build time already (no-JS readers see it); the browser script
 // below re-checks against today, because a stopped refresh means no rebuild.
 const asOf = utxoDataAsOf(utxoStats);
@@ -173,7 +190,7 @@ const asOfLabel = asOf ? formatDate(asOf.day, l.locale) : null;
                       <td class="py-1.5 pr-3 font-mono text-right">{fmt(a.sats / 1e8, 2)}</td>
                       <td class="py-1.5 pr-3">{a.since} <span class="text-muted">{m.utxo_years_short({ years: a.years }, l)}</span></td>
                       <td class="py-1.5">
-                        <a class="underline font-mono" href={`?tx=${a.txid}#machine`}>{short(a.txid)}</a>
+                        <a class="underline font-mono" href={`?tx=${a.txid}#machine`} translate="no">{short(a.txid)}</a>
                       </td>
                     </tr>
                   ))}
@@ -192,7 +209,7 @@ const asOfLabel = asOf ? formatDate(asOf.day, l.locale) : null;
       {copy.method.map((p) => (
         <p set:html={p.replaceAll("{confirmations}", () => confirmations)} />
       ))}
-      {utxoStats.source && <p class="font-mono text-xs">{m.utxo_node({ node: utxoStats.source.node }, l)}</p>}
+      {utxoStats.source && <p class="font-mono text-xs">{nodeBefore}<span translate="no">{utxoStats.source.node}</span>{nodeAfter}</p>}
     </div>
   </details>
 </section>

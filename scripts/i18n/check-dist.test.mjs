@@ -169,6 +169,26 @@ describe("pseudo-locale check", () => {
 		assert.deepEqual(checkPseudo(await pages(body), ["en-XA"], ["BCH"]), []);
 	});
 
+	// The markup of UtxoCharts.astro. The id and version are made up, so this
+	// passes on how they are marked, not on today's data.
+	const utxoData = (words) =>
+		[
+			`<tr><td>${words}</td><td><a href="?tx=0123#machine" translate="no">deadbeef…cafe</a></td></tr>`,
+			`<p>${pseudoize("Node:", "en-XA")} <span translate="no">/Another Node:99.1.0(EB64.0)/</span></p>`,
+		].join("");
+
+	test("a transaction id and node version marked as data pass", async () => {
+		const body = utxoData(pseudoize("Since", "en-XA"));
+		assert.deepEqual(checkPseudo(await pages(body), ["en-XA"], []), []);
+	});
+
+	test("an English sentence beside marked data fails", async () => {
+		const body = utxoData("Coins that slept");
+		assert.deepEqual(checkPseudo(await pages(body), ["en-XA"], []), [
+			'/en-XA/about: un-pseudo\'d "Coins that slept" (Coins, that, slept)',
+		]);
+	});
+
 	test("a nested declared fragment is skipped whole", async () => {
 		const errors = checkPseudo(
 			await pages("<div data-l10n-fallback><div>a</div>English tail</div>"),
