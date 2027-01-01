@@ -1,10 +1,10 @@
 [
 	{
 		"id": "zapit",
-		"checkedAt": "2026-12-31T14:30:36.318Z",
+		"checkedAt": "2027-01-01T14:56:45.406Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -12,7 +12,7 @@
 	},
 	{
 		"id": "paytaca",
-		"checkedAt": "2026-12-31T14:30:37.278Z",
+		"checkedAt": "2027-01-01T14:56:46.807Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -23,7 +23,7 @@
 	},
 	{
 		"id": "cashonize",
-		"checkedAt": "2026-12-31T14:30:37.018Z",
+		"checkedAt": "2027-01-01T14:56:46.477Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -34,7 +34,7 @@
 	},
 	{
 		"id": "electron-cash",
-		"checkedAt": "2026-12-31T14:30:37.095Z",
+		"checkedAt": "2027-01-01T14:56:46.488Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -45,7 +45,7 @@
 	},
 	{
 		"id": "stack-wallet",
-		"checkedAt": "2026-12-31T14:30:37.135Z",
+		"checkedAt": "2027-01-01T14:56:46.593Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -56,29 +56,29 @@
 	},
 	{
 		"id": "cake-wallet",
-		"checkedAt": "2026-12-31T14:30:37.007Z",
+		"checkedAt": "2027-01-01T14:56:46.496Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T13:21:14Z",
+		"lastCommit": "2027-01-01T13:43:27Z",
 		"lastRelease": "2026-12-16T04:19:26Z",
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "edge",
-		"checkedAt": "2026-12-31T14:30:37.129Z",
+		"checkedAt": "2027-01-01T14:56:48.329Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T14:30:07Z",
+		"lastCommit": "2027-01-01T14:55:12Z",
 		"lastRelease": "2026-12-24T21:57:15Z",
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "bitpay",
-		"checkedAt": "2026-12-31T14:30:37.097Z",
+		"checkedAt": "2027-01-01T14:56:46.478Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -89,7 +89,7 @@
 	},
 	{
 		"id": "fullstack-cash-wallet",
-		"checkedAt": "2026-12-31T14:30:37.122Z",
+		"checkedAt": "2027-01-01T14:56:46.671Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -100,7 +100,7 @@
 	},
 	{
 		"id": "exodus",
-		"checkedAt": "2026-12-31T14:30:36.504Z",
+		"checkedAt": "2027-01-01T14:56:45.821Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -111,7 +111,7 @@
 	},
 	{
 		"id": "guarda",
-		"checkedAt": "2026-12-31T14:30:36.847Z",
+		"checkedAt": "2027-01-01T14:56:45.770Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -122,7 +122,7 @@
 	},
 	{
 		"id": "coinbase-wallet",
-		"checkedAt": "2026-12-31T14:30:36.536Z",
+		"checkedAt": "2027-01-01T14:56:45.745Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -133,7 +133,7 @@
 	},
 	{
 		"id": "atomic-wallet",
-		"checkedAt": "2026-12-31T14:30:36.496Z",
+		"checkedAt": "2027-01-01T14:56:45.786Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -144,7 +144,7 @@
 	},
 	{
 		"id": "cashaddress-org",
-		"checkedAt": "2026-12-31T14:30:37.134Z",
+		"checkedAt": "2027-01-01T14:56:46.646Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -155,7 +155,7 @@
 	},
 	{
 		"id": "unstoppable-wallet",
-		"checkedAt": "2026-12-31T14:30:37.266Z",
+		"checkedAt": "2027-01-01T14:56:46.970Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -166,18 +166,18 @@
 	},
 	{
 		"id": "gem-wallet",
-		"checkedAt": "2026-12-31T14:30:37.063Z",
+		"checkedAt": "2027-01-01T14:56:46.737Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T08:21:51Z",
-		"lastRelease": "2026-12-24T22:17:59Z",
+		"lastCommit": "2027-01-01T14:49:11Z",
+		"lastRelease": "2027-01-01T05:27:03Z",
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "oxapay-wallet",
-		"checkedAt": "2026-12-31T14:30:36.908Z",
+		"checkedAt": "2027-01-01T14:56:45.927Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -188,7 +188,7 @@
 	},
 	{
 		"id": "coinomi",
-		"checkedAt": "2026-12-31T14:30:37.061Z",
+		"checkedAt": "2027-01-01T14:56:46.114Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -199,10 +199,10 @@
 	},
 	{
 		"id": "xdefi-wallet",
-		"checkedAt": "2026-12-31T14:30:37.223Z",
+		"checkedAt": "2027-01-01T14:56:46.320Z",
 		"httpStatus": 521,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -210,7 +210,7 @@
 	},
 	{
 		"id": "coin-space",
-		"checkedAt": "2026-12-31T14:30:37.751Z",
+		"checkedAt": "2027-01-01T14:56:47.174Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -221,7 +221,7 @@
 	},
 	{
 		"id": "trust-wallet",
-		"checkedAt": "2026-12-31T14:30:37.158Z",
+		"checkedAt": "2027-01-01T14:56:46.614Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -232,7 +232,7 @@
 	},
 	{
 		"id": "bitcoin-com-wallet",
-		"checkedAt": "2026-12-31T14:30:37.334Z",
+		"checkedAt": "2027-01-01T14:56:46.913Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -243,7 +243,7 @@
 	},
 	{
 		"id": "ownbit",
-		"checkedAt": "2026-12-31T14:30:37.812Z",
+		"checkedAt": "2027-01-01T14:56:47.261Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -254,7 +254,7 @@
 	},
 	{
 		"id": "satochip",
-		"checkedAt": "2026-12-31T14:30:40.284Z",
+		"checkedAt": "2027-01-01T14:56:49.864Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -265,29 +265,29 @@
 	},
 	{
 		"id": "ledger",
-		"checkedAt": "2026-12-31T14:30:37.630Z",
+		"checkedAt": "2027-01-01T14:56:47.272Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T14:30:13Z",
+		"lastCommit": "2027-01-01T02:11:37Z",
 		"lastRelease": "2026-12-15T15:05:46Z",
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "trezor",
-		"checkedAt": "2026-12-31T14:30:37.658Z",
+		"checkedAt": "2027-01-01T14:56:47.338Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T10:11:07Z",
+		"lastCommit": "2027-01-01T14:50:54Z",
 		"lastRelease": null,
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "keepkey",
-		"checkedAt": "2026-12-31T14:30:37.699Z",
+		"checkedAt": "2027-01-01T14:56:47.571Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -298,18 +298,18 @@
 	},
 	{
 		"id": "onekey",
-		"checkedAt": "2026-12-31T14:30:37.943Z",
+		"checkedAt": "2027-01-01T14:56:47.581Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
-		"lastCommit": "2026-12-31T14:06:26Z",
+		"lastCommit": "2027-01-01T14:50:17Z",
 		"lastRelease": "2026-12-02T15:26:11Z",
 		"archived": false,
 		"state": "alive"
 	},
 	{
 		"id": "keystone",
-		"checkedAt": "2026-12-31T14:30:37.705Z",
+		"checkedAt": "2027-01-01T14:56:47.462Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -320,7 +320,7 @@
 	},
 	{
 		"id": "tangem",
-		"checkedAt": "2026-12-31T14:30:37.683Z",
+		"checkedAt": "2027-01-01T14:56:47.418Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -331,7 +331,7 @@
 	},
 	{
 		"id": "safepal",
-		"checkedAt": "2026-12-31T14:30:37.482Z",
+		"checkedAt": "2027-01-01T14:56:47.153Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -342,7 +342,7 @@
 	},
 	{
 		"id": "ellipal",
-		"checkedAt": "2026-12-31T14:30:37.546Z",
+		"checkedAt": "2027-01-01T14:56:47.187Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -353,7 +353,7 @@
 	},
 	{
 		"id": "kraken",
-		"checkedAt": "2026-12-31T14:30:37.373Z",
+		"checkedAt": "2027-01-01T14:56:47.189Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -364,7 +364,7 @@
 	},
 	{
 		"id": "gemini",
-		"checkedAt": "2026-12-31T14:30:37.389Z",
+		"checkedAt": "2027-01-01T14:56:47.353Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -375,7 +375,7 @@
 	},
 	{
 		"id": "bitcoinvn",
-		"checkedAt": "2026-12-31T14:30:37.772Z",
+		"checkedAt": "2027-01-01T14:56:47.631Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -386,7 +386,7 @@
 	},
 	{
 		"id": "coinbase",
-		"checkedAt": "2026-12-31T14:30:37.502Z",
+		"checkedAt": "2027-01-01T14:56:47.296Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -397,7 +397,7 @@
 	},
 	{
 		"id": "binance",
-		"checkedAt": "2026-12-31T14:30:37.514Z",
+		"checkedAt": "2027-01-01T14:56:47.419Z",
 		"httpStatus": 202,
 		"error": null,
 		"failures": 0,
@@ -408,7 +408,7 @@
 	},
 	{
 		"id": "okx",
-		"checkedAt": "2026-12-31T14:30:37.982Z",
+		"checkedAt": "2027-01-01T14:56:48.024Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -419,7 +419,7 @@
 	},
 	{
 		"id": "coinex",
-		"checkedAt": "2026-12-31T14:30:37.631Z",
+		"checkedAt": "2027-01-01T14:56:47.496Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -430,10 +430,10 @@
 	},
 	{
 		"id": "huobi",
-		"checkedAt": "2026-12-31T14:30:37.645Z",
+		"checkedAt": "2027-01-01T14:56:47.483Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 94,
+		"failures": 95,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -441,7 +441,7 @@
 	},
 	{
 		"id": "buda",
-		"checkedAt": "2026-12-31T14:30:37.746Z",
+		"checkedAt": "2027-01-01T14:56:47.572Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -452,7 +452,7 @@
 	},
 	{
 		"id": "coincola",
-		"checkedAt": "2026-12-31T14:30:39.451Z",
+		"checkedAt": "2027-01-01T14:56:50.869Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -463,7 +463,7 @@
 	},
 	{
 		"id": "bitstamp",
-		"checkedAt": "2026-12-31T14:30:37.676Z",
+		"checkedAt": "2027-01-01T14:56:47.561Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -474,7 +474,7 @@
 	},
 	{
 		"id": "cex-io",
-		"checkedAt": "2026-12-31T14:30:38.001Z",
+		"checkedAt": "2027-01-01T14:56:47.889Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -485,7 +485,7 @@
 	},
 	{
 		"id": "uphold",
-		"checkedAt": "2026-12-31T14:30:37.735Z",
+		"checkedAt": "2027-01-01T14:56:47.742Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -496,7 +496,7 @@
 	},
 	{
 		"id": "etoro",
-		"checkedAt": "2026-12-31T14:30:37.758Z",
+		"checkedAt": "2027-01-01T14:56:47.692Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -507,7 +507,7 @@
 	},
 	{
 		"id": "crypto-com",
-		"checkedAt": "2026-12-31T14:30:37.768Z",
+		"checkedAt": "2027-01-01T14:56:47.818Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -518,7 +518,7 @@
 	},
 	{
 		"id": "coincheck",
-		"checkedAt": "2026-12-31T14:30:37.933Z",
+		"checkedAt": "2027-01-01T14:56:47.914Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -529,7 +529,7 @@
 	},
 	{
 		"id": "independent-reserve",
-		"checkedAt": "2026-12-31T14:30:38.006Z",
+		"checkedAt": "2027-01-01T14:56:47.941Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -540,10 +540,10 @@
 	},
 	{
 		"id": "korbit",
-		"checkedAt": "2026-12-31T14:30:38.245Z",
+		"checkedAt": "2027-01-01T14:56:48.137Z",
 		"httpStatus": null,
 		"error": "redirects to miraeasset.com",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -551,7 +551,7 @@
 	},
 	{
 		"id": "poloniex",
-		"checkedAt": "2026-12-31T14:30:37.802Z",
+		"checkedAt": "2027-01-01T14:56:48.322Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -562,7 +562,7 @@
 	},
 	{
 		"id": "karsha",
-		"checkedAt": "2026-12-31T14:30:38.168Z",
+		"checkedAt": "2027-01-01T14:56:48.363Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -573,7 +573,7 @@
 	},
 	{
 		"id": "coinfalcon",
-		"checkedAt": "2026-12-31T14:30:38.297Z",
+		"checkedAt": "2027-01-01T14:56:54.491Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -584,7 +584,7 @@
 	},
 	{
 		"id": "bitflyer",
-		"checkedAt": "2026-12-31T14:30:37.852Z",
+		"checkedAt": "2027-01-01T14:56:47.943Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -595,7 +595,7 @@
 	},
 	{
 		"id": "bitvavo",
-		"checkedAt": "2026-12-31T14:30:37.855Z",
+		"checkedAt": "2027-01-01T14:56:48.005Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -606,10 +606,10 @@
 	},
 	{
 		"id": "matrixport",
-		"checkedAt": "2026-12-31T14:30:38.908Z",
+		"checkedAt": "2027-01-01T14:56:48.694Z",
 		"httpStatus": null,
 		"error": "redirects to bit.com",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -617,7 +617,7 @@
 	},
 	{
 		"id": "sideshift-ai",
-		"checkedAt": "2026-12-31T14:30:38.600Z",
+		"checkedAt": "2027-01-01T14:56:49.153Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -628,7 +628,7 @@
 	},
 	{
 		"id": "thorswap",
-		"checkedAt": "2026-12-31T14:30:38.279Z",
+		"checkedAt": "2027-01-01T14:56:48.628Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -639,7 +639,7 @@
 	},
 	{
 		"id": "shapeshift",
-		"checkedAt": "2026-12-31T14:30:38.141Z",
+		"checkedAt": "2027-01-01T14:56:48.438Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -650,7 +650,7 @@
 	},
 	{
 		"id": "changenow",
-		"checkedAt": "2026-12-31T14:30:38.046Z",
+		"checkedAt": "2027-01-01T14:56:48.554Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -661,7 +661,7 @@
 	},
 	{
 		"id": "stealthex",
-		"checkedAt": "2026-12-31T14:30:38.056Z",
+		"checkedAt": "2027-01-01T14:56:48.405Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -672,7 +672,7 @@
 	},
 	{
 		"id": "simpleswap",
-		"checkedAt": "2026-12-31T14:30:38.421Z",
+		"checkedAt": "2027-01-01T14:56:48.821Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -683,7 +683,7 @@
 	},
 	{
 		"id": "swapzone",
-		"checkedAt": "2026-12-31T14:30:38.099Z",
+		"checkedAt": "2027-01-01T14:56:48.500Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -694,7 +694,7 @@
 	},
 	{
 		"id": "changelly",
-		"checkedAt": "2026-12-31T14:30:38.482Z",
+		"checkedAt": "2027-01-01T14:56:48.858Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -705,7 +705,7 @@
 	},
 	{
 		"id": "cyphergoat",
-		"checkedAt": "2026-12-31T14:30:38.980Z",
+		"checkedAt": "2027-01-01T14:56:49.457Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -716,7 +716,7 @@
 	},
 	{
 		"id": "flashift",
-		"checkedAt": "2026-12-31T14:30:38.268Z",
+		"checkedAt": "2027-01-01T14:56:48.535Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -727,7 +727,7 @@
 	},
 	{
 		"id": "whalesheaven",
-		"checkedAt": "2026-12-31T14:30:39.224Z",
+		"checkedAt": "2027-01-01T14:56:49.606Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -738,7 +738,7 @@
 	},
 	{
 		"id": "bestrate",
-		"checkedAt": "2026-12-31T14:30:38.441Z",
+		"checkedAt": "2027-01-01T14:56:48.791Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -749,7 +749,7 @@
 	},
 	{
 		"id": "basicswap",
-		"checkedAt": "2026-12-31T14:30:38.964Z",
+		"checkedAt": "2027-01-01T14:56:49.320Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -760,7 +760,7 @@
 	},
 	{
 		"id": "axeswap",
-		"checkedAt": "2026-12-31T14:30:38.893Z",
+		"checkedAt": "2027-01-01T14:56:49.416Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -771,7 +771,7 @@
 	},
 	{
 		"id": "coinatmradar",
-		"checkedAt": "2026-12-31T14:30:38.385Z",
+		"checkedAt": "2027-01-01T14:56:48.770Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -782,7 +782,7 @@
 	},
 	{
 		"id": "fastbtc-atm",
-		"checkedAt": "2026-12-31T14:30:38.423Z",
+		"checkedAt": "2027-01-01T14:56:48.838Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -793,7 +793,7 @@
 	},
 	{
 		"id": "coingate-spend",
-		"checkedAt": "2026-12-31T14:30:38.485Z",
+		"checkedAt": "2027-01-01T14:56:48.849Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -804,7 +804,7 @@
 	},
 	{
 		"id": "alfatop",
-		"checkedAt": "2026-12-31T14:30:40.077Z",
+		"checkedAt": "2027-01-01T14:56:51.292Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -815,7 +815,7 @@
 	},
 	{
 		"id": "egifter",
-		"checkedAt": "2026-12-31T14:30:38.481Z",
+		"checkedAt": "2027-01-01T14:56:48.896Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -826,7 +826,7 @@
 	},
 	{
 		"id": "bitgree",
-		"checkedAt": "2026-12-31T14:30:38.520Z",
+		"checkedAt": "2027-01-01T14:56:48.991Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -837,7 +837,7 @@
 	},
 	{
 		"id": "menufy",
-		"checkedAt": "2026-12-31T14:30:38.542Z",
+		"checkedAt": "2027-01-01T14:56:49.151Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -848,10 +848,10 @@
 	},
 	{
 		"id": "swagme-cash",
-		"checkedAt": "2026-12-31T14:30:38.512Z",
+		"checkedAt": "2027-01-01T14:56:49.112Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -859,7 +859,7 @@
 	},
 	{
 		"id": "travala",
-		"checkedAt": "2026-12-31T14:30:38.926Z",
+		"checkedAt": "2027-01-01T14:56:49.512Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -870,7 +870,7 @@
 	},
 	{
 		"id": "overstock",
-		"checkedAt": "2026-12-31T14:30:38.672Z",
+		"checkedAt": "2027-01-01T14:56:49.367Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -881,7 +881,7 @@
 	},
 	{
 		"id": "keys4coins",
-		"checkedAt": "2026-12-31T14:30:38.608Z",
+		"checkedAt": "2027-01-01T14:56:49.227Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -892,7 +892,7 @@
 	},
 	{
 		"id": "namecheap",
-		"checkedAt": "2026-12-31T14:30:38.643Z",
+		"checkedAt": "2027-01-01T14:56:49.231Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -903,7 +903,7 @@
 	},
 	{
 		"id": "ramnode",
-		"checkedAt": "2026-12-31T14:30:38.935Z",
+		"checkedAt": "2027-01-01T14:56:49.853Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -914,10 +914,10 @@
 	},
 	{
 		"id": "cheapair",
-		"checkedAt": "2026-12-31T14:30:38.731Z",
-		"httpStatus": 403,
-		"error": null,
-		"failures": 0,
+		"checkedAt": "2027-01-01T14:56:49.578Z",
+		"httpStatus": null,
+		"error": "redirects to cheapoair.com",
+		"failures": 1,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -925,7 +925,7 @@
 	},
 	{
 		"id": "mullvad",
-		"checkedAt": "2026-12-31T14:30:39.282Z",
+		"checkedAt": "2027-01-01T14:56:50.122Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -936,10 +936,10 @@
 	},
 	{
 		"id": "satoshis-angels",
-		"checkedAt": "2026-12-31T14:30:38.731Z",
+		"checkedAt": "2027-01-01T14:56:49.367Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -947,7 +947,7 @@
 	},
 	{
 		"id": "newegg",
-		"checkedAt": "2026-12-31T14:30:38.762Z",
+		"checkedAt": "2027-01-01T14:56:49.438Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -958,10 +958,10 @@
 	},
 	{
 		"id": "one-surgery",
-		"checkedAt": "2026-12-31T14:30:48.831Z",
+		"checkedAt": "2027-01-01T14:56:49.835Z",
 		"httpStatus": null,
-		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 6,
+		"error": "UND_ERR_SOCKET",
+		"failures": 7,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -969,7 +969,7 @@
 	},
 	{
 		"id": "apmex",
-		"checkedAt": "2026-12-31T14:30:38.931Z",
+		"checkedAt": "2027-01-01T14:56:49.551Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -980,7 +980,7 @@
 	},
 	{
 		"id": "att",
-		"checkedAt": "2026-12-31T14:30:39.091Z",
+		"checkedAt": "2027-01-01T14:56:49.770Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -991,7 +991,7 @@
 	},
 	{
 		"id": "dish-tv",
-		"checkedAt": "2026-12-31T14:30:39.048Z",
+		"checkedAt": "2027-01-01T14:56:49.736Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1002,7 +1002,7 @@
 	},
 	{
 		"id": "visionati",
-		"checkedAt": "2026-12-31T14:30:39.337Z",
+		"checkedAt": "2027-01-01T14:56:49.772Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1013,10 +1013,10 @@
 	},
 	{
 		"id": "alagoria",
-		"checkedAt": "2026-12-31T14:30:53.936Z",
+		"checkedAt": "2027-01-01T14:57:04.579Z",
 		"httpStatus": null,
 		"error": "TimeoutError",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1024,7 +1024,7 @@
 	},
 	{
 		"id": "ipfs-bch",
-		"checkedAt": "2026-12-31T14:30:39.096Z",
+		"checkedAt": "2027-01-01T14:56:49.843Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1035,7 +1035,7 @@
 	},
 	{
 		"id": "paytaca-map",
-		"checkedAt": "2026-12-31T14:30:39.263Z",
+		"checkedAt": "2027-01-01T14:56:50.047Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1046,7 +1046,7 @@
 	},
 	{
 		"id": "bitcoin-com-map",
-		"checkedAt": "2026-12-31T14:30:39.122Z",
+		"checkedAt": "2027-01-01T14:56:49.921Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -1057,7 +1057,7 @@
 	},
 	{
 		"id": "cryptwerk",
-		"checkedAt": "2026-12-31T14:30:39.211Z",
+		"checkedAt": "2027-01-01T14:56:49.973Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1068,10 +1068,10 @@
 	},
 	{
 		"id": "noise-app",
-		"checkedAt": "2026-12-31T14:30:39.924Z",
+		"checkedAt": "2027-01-01T14:56:51.145Z",
 		"httpStatus": 410,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1079,7 +1079,7 @@
 	},
 	{
 		"id": "read-cash",
-		"checkedAt": "2026-12-31T14:30:39.498Z",
+		"checkedAt": "2027-01-01T14:56:50.502Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1090,7 +1090,7 @@
 	},
 	{
 		"id": "cashrain",
-		"checkedAt": "2026-12-31T14:30:39.430Z",
+		"checkedAt": "2027-01-01T14:56:51.144Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1101,7 +1101,7 @@
 	},
 	{
 		"id": "glimpse-cash",
-		"checkedAt": "2026-12-31T14:30:39.262Z",
+		"checkedAt": "2027-01-01T14:56:50.084Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1112,7 +1112,7 @@
 	},
 	{
 		"id": "chaintip",
-		"checkedAt": "2026-12-31T14:30:39.369Z",
+		"checkedAt": "2027-01-01T14:56:50.401Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1123,10 +1123,10 @@
 	},
 	{
 		"id": "tipbitcoincash",
-		"checkedAt": "2026-12-31T14:30:39.263Z",
+		"checkedAt": "2027-01-01T14:56:49.973Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1134,7 +1134,7 @@
 	},
 	{
 		"id": "cointree",
-		"checkedAt": "2026-12-31T14:30:39.439Z",
+		"checkedAt": "2027-01-01T14:56:50.394Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1145,7 +1145,7 @@
 	},
 	{
 		"id": "issues-cash",
-		"checkedAt": "2026-12-31T14:30:40.198Z",
+		"checkedAt": "2027-01-01T14:56:51.516Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1156,7 +1156,7 @@
 	},
 	{
 		"id": "purelypeer",
-		"checkedAt": "2026-12-31T14:30:39.652Z",
+		"checkedAt": "2027-01-01T14:56:50.881Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1167,7 +1167,7 @@
 	},
 	{
 		"id": "gaze-cash",
-		"checkedAt": "2026-12-31T14:30:39.417Z",
+		"checkedAt": "2027-01-01T14:56:50.757Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1178,7 +1178,7 @@
 	},
 	{
 		"id": "memo-cash",
-		"checkedAt": "2026-12-31T14:30:40.513Z",
+		"checkedAt": "2027-01-01T14:56:52.106Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1189,10 +1189,10 @@
 	},
 	{
 		"id": "bchouse-app",
-		"checkedAt": "2026-12-31T14:30:39.450Z",
+		"checkedAt": "2027-01-01T14:56:50.855Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1200,7 +1200,7 @@
 	},
 	{
 		"id": "yt-bch-university",
-		"checkedAt": "2026-12-31T14:30:39.651Z",
+		"checkedAt": "2027-01-01T14:56:51.070Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1211,7 +1211,7 @@
 	},
 	{
 		"id": "yt-bitcoin-out-loud",
-		"checkedAt": "2026-12-31T14:30:39.765Z",
+		"checkedAt": "2027-01-01T14:56:51.142Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1222,7 +1222,7 @@
 	},
 	{
 		"id": "moria-protocol",
-		"checkedAt": "2026-12-31T14:30:39.564Z",
+		"checkedAt": "2027-01-01T14:56:51.177Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1233,10 +1233,10 @@
 	},
 	{
 		"id": "permute-cash",
-		"checkedAt": "2026-12-31T14:30:39.503Z",
+		"checkedAt": "2027-01-01T14:56:50.980Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1244,7 +1244,7 @@
 	},
 	{
 		"id": "anyhedge",
-		"checkedAt": "2026-12-31T14:30:39.769Z",
+		"checkedAt": "2027-01-01T14:56:51.210Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1255,7 +1255,7 @@
 	},
 	{
 		"id": "cauldrondex",
-		"checkedAt": "2026-12-31T14:30:39.599Z",
+		"checkedAt": "2027-01-01T14:56:51.157Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1266,7 +1266,7 @@
 	},
 	{
 		"id": "tapswap",
-		"checkedAt": "2026-12-31T14:30:39.682Z",
+		"checkedAt": "2027-01-01T14:56:51.566Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1277,10 +1277,10 @@
 	},
 	{
 		"id": "fex-cash",
-		"checkedAt": "2026-12-31T14:30:50.345Z",
+		"checkedAt": "2027-01-01T14:57:02.041Z",
 		"httpStatus": null,
 		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": "2024-03-09T10:10:20Z",
 		"lastRelease": null,
 		"archived": false,
@@ -1288,7 +1288,7 @@
 	},
 	{
 		"id": "guanaco",
-		"checkedAt": "2026-12-31T14:30:39.897Z",
+		"checkedAt": "2027-01-01T14:56:51.458Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1299,10 +1299,10 @@
 	},
 	{
 		"id": "eidex",
-		"checkedAt": "2026-12-31T14:30:39.780Z",
+		"checkedAt": "2027-01-01T14:56:51.744Z",
 		"httpStatus": 530,
 		"error": null,
-		"failures": 12,
+		"failures": 13,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1310,7 +1310,7 @@
 	},
 	{
 		"id": "bch-bull",
-		"checkedAt": "2026-12-31T14:30:40.107Z",
+		"checkedAt": "2027-01-01T14:56:51.834Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1321,7 +1321,7 @@
 	},
 	{
 		"id": "sideshift-staking",
-		"checkedAt": "2026-12-31T14:30:40.269Z",
+		"checkedAt": "2027-01-01T14:56:52.150Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1332,7 +1332,7 @@
 	},
 	{
 		"id": "paryonusd",
-		"checkedAt": "2026-12-31T14:30:40.875Z",
+		"checkedAt": "2027-01-01T14:56:52.799Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1343,7 +1343,7 @@
 	},
 	{
 		"id": "future-bitcoin-cash",
-		"checkedAt": "2026-12-31T14:30:40.602Z",
+		"checkedAt": "2027-01-01T14:56:52.552Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1354,7 +1354,7 @@
 	},
 	{
 		"id": "badgers-cash",
-		"checkedAt": "2026-12-31T14:30:40.641Z",
+		"checkedAt": "2027-01-01T14:56:52.407Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1365,7 +1365,7 @@
 	},
 	{
 		"id": "bch-games",
-		"checkedAt": "2026-12-31T14:30:40.153Z",
+		"checkedAt": "2027-01-01T14:56:51.729Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -1376,7 +1376,7 @@
 	},
 	{
 		"id": "satoshi-dice",
-		"checkedAt": "2026-12-31T14:30:40.637Z",
+		"checkedAt": "2027-01-01T14:56:52.301Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1387,10 +1387,10 @@
 	},
 	{
 		"id": "spin-bch",
-		"checkedAt": "2026-12-31T14:30:40.163Z",
+		"checkedAt": "2027-01-01T14:56:51.799Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1398,7 +1398,7 @@
 	},
 	{
 		"id": "blockchain-poker",
-		"checkedAt": "2026-12-31T14:30:40.240Z",
+		"checkedAt": "2027-01-01T14:56:51.974Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1409,7 +1409,7 @@
 	},
 	{
 		"id": "basepoker",
-		"checkedAt": "2026-12-31T14:30:40.230Z",
+		"checkedAt": "2027-01-01T14:56:51.895Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1420,7 +1420,7 @@
 	},
 	{
 		"id": "bugs-cash",
-		"checkedAt": "2026-12-31T14:30:40.873Z",
+		"checkedAt": "2027-01-01T14:56:52.577Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1431,7 +1431,7 @@
 	},
 	{
 		"id": "gumshoe",
-		"checkedAt": "2026-12-31T14:30:40.397Z",
+		"checkedAt": "2027-01-01T14:56:52.061Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1442,7 +1442,7 @@
 	},
 	{
 		"id": "bch-global-lotto",
-		"checkedAt": "2026-12-31T14:30:40.702Z",
+		"checkedAt": "2027-01-01T14:56:52.382Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1453,18 +1453,18 @@
 	},
 	{
 		"id": "crypto-woo",
-		"checkedAt": "2026-12-31T14:30:40.328Z",
-		"httpStatus": 403,
+		"checkedAt": "2027-01-01T14:56:52.155Z",
+		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
-		"state": "unknown"
+		"state": "alive"
 	},
 	{
 		"id": "prompt-cash",
-		"checkedAt": "2026-12-31T14:30:40.815Z",
+		"checkedAt": "2027-01-01T14:56:52.695Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1475,7 +1475,7 @@
 	},
 	{
 		"id": "bitcart",
-		"checkedAt": "2026-12-31T14:30:41.023Z",
+		"checkedAt": "2027-01-01T14:56:53.094Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1486,7 +1486,7 @@
 	},
 	{
 		"id": "cashpayserver",
-		"checkedAt": "2026-12-31T14:30:41.066Z",
+		"checkedAt": "2027-01-01T14:56:52.893Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1497,10 +1497,10 @@
 	},
 	{
 		"id": "coinbase-commerce",
-		"checkedAt": "2026-12-31T14:30:40.708Z",
+		"checkedAt": "2027-01-01T14:56:52.414Z",
 		"httpStatus": 502,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1508,7 +1508,7 @@
 	},
 	{
 		"id": "gourl-io",
-		"checkedAt": "2026-12-31T14:30:41.021Z",
+		"checkedAt": "2027-01-01T14:56:52.819Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1519,7 +1519,7 @@
 	},
 	{
 		"id": "pay-button",
-		"checkedAt": "2026-12-31T14:30:41.288Z",
+		"checkedAt": "2027-01-01T14:56:53.471Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1530,7 +1530,7 @@
 	},
 	{
 		"id": "coingate-accept",
-		"checkedAt": "2026-12-31T14:30:40.767Z",
+		"checkedAt": "2027-01-01T14:56:52.512Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1541,7 +1541,7 @@
 	},
 	{
 		"id": "coinpayments",
-		"checkedAt": "2026-12-31T14:30:40.806Z",
+		"checkedAt": "2027-01-01T14:56:52.625Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1552,10 +1552,10 @@
 	},
 	{
 		"id": "pos-cash",
-		"checkedAt": "2026-12-31T14:30:40.832Z",
+		"checkedAt": "2027-01-01T14:56:52.580Z",
 		"httpStatus": null,
 		"error": "CERT_HAS_EXPIRED",
-		"failures": 29,
+		"failures": 30,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1563,7 +1563,7 @@
 	},
 	{
 		"id": "scan-to-pay",
-		"checkedAt": "2026-12-31T14:30:41.039Z",
+		"checkedAt": "2027-01-01T14:56:52.882Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1574,7 +1574,7 @@
 	},
 	{
 		"id": "cashtags",
-		"checkedAt": "2026-12-31T14:30:41.077Z",
+		"checkedAt": "2027-01-01T14:56:52.898Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1585,7 +1585,7 @@
 	},
 	{
 		"id": "event-cash",
-		"checkedAt": "2026-12-31T14:30:40.891Z",
+		"checkedAt": "2027-01-01T14:56:52.758Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1596,7 +1596,7 @@
 	},
 	{
 		"id": "bitrequest",
-		"checkedAt": "2026-12-31T14:30:41.117Z",
+		"checkedAt": "2027-01-01T14:56:52.989Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1607,7 +1607,7 @@
 	},
 	{
 		"id": "mobazha",
-		"checkedAt": "2026-12-31T14:30:40.993Z",
+		"checkedAt": "2027-01-01T14:56:52.940Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1618,7 +1618,7 @@
 	},
 	{
 		"id": "stickers-cash",
-		"checkedAt": "2026-12-31T14:30:40.963Z",
+		"checkedAt": "2027-01-01T14:56:53.153Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1629,7 +1629,7 @@
 	},
 	{
 		"id": "nowpayments",
-		"checkedAt": "2026-12-31T14:30:40.990Z",
+		"checkedAt": "2027-01-01T14:56:52.965Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1640,7 +1640,7 @@
 	},
 	{
 		"id": "oxapay",
-		"checkedAt": "2026-12-31T14:30:41.020Z",
+		"checkedAt": "2027-01-01T14:56:52.974Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -1651,7 +1651,7 @@
 	},
 	{
 		"id": "alfacoins",
-		"checkedAt": "2026-12-31T14:30:41.898Z",
+		"checkedAt": "2027-01-01T14:56:53.392Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1662,7 +1662,7 @@
 	},
 	{
 		"id": "apirone",
-		"checkedAt": "2026-12-31T14:30:41.187Z",
+		"checkedAt": "2027-01-01T14:56:53.169Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1673,7 +1673,7 @@
 	},
 	{
 		"id": "rocketr",
-		"checkedAt": "2026-12-31T14:30:41.148Z",
+		"checkedAt": "2027-01-01T14:56:53.148Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1684,7 +1684,7 @@
 	},
 	{
 		"id": "alchemy-pay",
-		"checkedAt": "2026-12-31T14:30:41.074Z",
+		"checkedAt": "2027-01-01T14:56:53.149Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1695,7 +1695,7 @@
 	},
 	{
 		"id": "aeon-xyz",
-		"checkedAt": "2026-12-31T14:30:41.069Z",
+		"checkedAt": "2027-01-01T14:56:53.153Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1706,7 +1706,7 @@
 	},
 	{
 		"id": "gocrypto",
-		"checkedAt": "2026-12-31T14:30:41.155Z",
+		"checkedAt": "2027-01-01T14:56:53.423Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1717,7 +1717,7 @@
 	},
 	{
 		"id": "living-room-of-satoshi",
-		"checkedAt": "2026-12-31T14:30:41.164Z",
+		"checkedAt": "2027-01-01T14:56:53.306Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1728,10 +1728,10 @@
 	},
 	{
 		"id": "paytaca-payment-hub",
-		"checkedAt": "2026-12-31T14:30:56.074Z",
+		"checkedAt": "2027-01-01T14:57:08.148Z",
 		"httpStatus": null,
 		"error": "TimeoutError",
-		"failures": 73,
+		"failures": 74,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1739,7 +1739,7 @@
 	},
 	{
 		"id": "httpay",
-		"checkedAt": "2026-12-31T14:30:41.501Z",
+		"checkedAt": "2027-01-01T14:56:53.588Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1750,7 +1750,7 @@
 	},
 	{
 		"id": "mainnetjs",
-		"checkedAt": "2026-12-31T14:30:41.977Z",
+		"checkedAt": "2027-01-01T14:56:54.180Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1761,7 +1761,7 @@
 	},
 	{
 		"id": "libauth",
-		"checkedAt": "2026-12-31T14:30:41.771Z",
+		"checkedAt": "2027-01-01T14:56:53.981Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1772,7 +1772,7 @@
 	},
 	{
 		"id": "oracles-cash",
-		"checkedAt": "2026-12-31T14:30:41.434Z",
+		"checkedAt": "2027-01-01T14:56:53.701Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1783,7 +1783,7 @@
 	},
 	{
 		"id": "bitcash-python",
-		"checkedAt": "2026-12-31T14:30:41.772Z",
+		"checkedAt": "2027-01-01T14:56:54.270Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1794,7 +1794,7 @@
 	},
 	{
 		"id": "bitcoincashclient",
-		"checkedAt": "2026-12-31T14:30:42.198Z",
+		"checkedAt": "2027-01-01T14:56:54.662Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1805,10 +1805,10 @@
 	},
 	{
 		"id": "bitcoincashj",
-		"checkedAt": "2026-12-31T14:30:41.423Z",
+		"checkedAt": "2027-01-01T14:56:53.569Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1816,7 +1816,7 @@
 	},
 	{
 		"id": "bch-js",
-		"checkedAt": "2026-12-31T14:30:42.422Z",
+		"checkedAt": "2027-01-01T14:56:54.628Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1827,7 +1827,7 @@
 	},
 	{
 		"id": "rust-bitcoincash",
-		"checkedAt": "2026-12-31T14:30:41.890Z",
+		"checkedAt": "2027-01-01T14:56:54.011Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1838,7 +1838,7 @@
 	},
 	{
 		"id": "cashp",
-		"checkedAt": "2026-12-31T14:30:42.348Z",
+		"checkedAt": "2027-01-01T14:56:54.683Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1849,7 +1849,7 @@
 	},
 	{
 		"id": "bitcoinkit-ios",
-		"checkedAt": "2026-12-31T14:30:42.682Z",
+		"checkedAt": "2027-01-01T14:56:54.822Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1860,7 +1860,7 @@
 	},
 	{
 		"id": "bitcoinkit-android",
-		"checkedAt": "2026-12-31T14:30:42.694Z",
+		"checkedAt": "2027-01-01T14:56:55.015Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1871,10 +1871,10 @@
 	},
 	{
 		"id": "chaingraph",
-		"checkedAt": "2026-12-31T14:30:42.447Z",
+		"checkedAt": "2027-01-01T14:56:54.716Z",
 		"httpStatus": 402,
 		"error": null,
-		"failures": 22,
+		"failures": 23,
 		"lastCommit": "2025-11-16T01:53:02Z",
 		"lastRelease": "2025-11-16T01:53:00Z",
 		"archived": false,
@@ -1882,7 +1882,7 @@
 	},
 	{
 		"id": "bitbox-sdk-lite",
-		"checkedAt": "2026-12-31T14:30:42.953Z",
+		"checkedAt": "2027-01-01T14:56:55.422Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1893,7 +1893,7 @@
 	},
 	{
 		"id": "haskoin-core",
-		"checkedAt": "2026-12-31T14:30:42.988Z",
+		"checkedAt": "2027-01-01T14:56:55.260Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1904,7 +1904,7 @@
 	},
 	{
 		"id": "bitcore-lib-cash",
-		"checkedAt": "2026-12-31T14:30:43.127Z",
+		"checkedAt": "2027-01-01T14:56:55.442Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1915,7 +1915,7 @@
 	},
 	{
 		"id": "python-bitcoincash",
-		"checkedAt": "2026-12-31T14:30:43.284Z",
+		"checkedAt": "2027-01-01T14:56:55.707Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1926,10 +1926,10 @@
 	},
 	{
 		"id": "signup-cash",
-		"checkedAt": "2026-12-31T14:30:42.448Z",
+		"checkedAt": "2027-01-01T14:56:54.794Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -1937,7 +1937,7 @@
 	},
 	{
 		"id": "be-cash",
-		"checkedAt": "2026-12-31T14:30:43.451Z",
+		"checkedAt": "2027-01-01T14:56:55.770Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1948,7 +1948,7 @@
 	},
 	{
 		"id": "rbch",
-		"checkedAt": "2026-12-31T14:30:42.980Z",
+		"checkedAt": "2027-01-01T14:56:55.220Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1959,7 +1959,7 @@
 	},
 	{
 		"id": "p2p-cash",
-		"checkedAt": "2026-12-31T14:30:43.801Z",
+		"checkedAt": "2027-01-01T14:56:56.086Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1970,7 +1970,7 @@
 	},
 	{
 		"id": "rpckit",
-		"checkedAt": "2026-12-31T14:30:43.220Z",
+		"checkedAt": "2027-01-01T14:56:55.504Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1981,7 +1981,7 @@
 	},
 	{
 		"id": "mem-cash",
-		"checkedAt": "2026-12-31T14:30:43.882Z",
+		"checkedAt": "2027-01-01T14:56:56.193Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -1992,7 +1992,7 @@
 	},
 	{
 		"id": "cashlab",
-		"checkedAt": "2026-12-31T14:30:43.957Z",
+		"checkedAt": "2027-01-01T14:56:56.340Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2003,7 +2003,7 @@
 	},
 	{
 		"id": "xo-stack",
-		"checkedAt": "2026-12-31T14:30:43.312Z",
+		"checkedAt": "2027-01-01T14:56:55.718Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2014,7 +2014,7 @@
 	},
 	{
 		"id": "documentation-cash",
-		"checkedAt": "2026-12-31T14:30:43.400Z",
+		"checkedAt": "2027-01-01T14:56:55.650Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2025,7 +2025,7 @@
 	},
 	{
 		"id": "reference-cash",
-		"checkedAt": "2026-12-31T14:30:43.366Z",
+		"checkedAt": "2027-01-01T14:56:55.508Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2036,7 +2036,7 @@
 	},
 	{
 		"id": "bch-standards",
-		"checkedAt": "2026-12-31T14:30:43.850Z",
+		"checkedAt": "2027-01-01T14:56:56.050Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2047,7 +2047,7 @@
 	},
 	{
 		"id": "electrum-cash-protocol-docs",
-		"checkedAt": "2026-12-31T14:30:43.481Z",
+		"checkedAt": "2027-01-01T14:56:55.630Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2058,7 +2058,7 @@
 	},
 	{
 		"id": "electroncash-wiki",
-		"checkedAt": "2026-12-31T14:30:45.060Z",
+		"checkedAt": "2027-01-01T14:56:56.940Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2069,7 +2069,7 @@
 	},
 	{
 		"id": "upgrade-specs",
-		"checkedAt": "2026-12-31T14:30:43.635Z",
+		"checkedAt": "2027-01-01T14:56:55.935Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2080,7 +2080,7 @@
 	},
 	{
 		"id": "vm-cash",
-		"checkedAt": "2026-12-31T14:30:43.569Z",
+		"checkedAt": "2027-01-01T14:56:55.944Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2091,10 +2091,10 @@
 	},
 	{
 		"id": "real-bitcoin-fam",
-		"checkedAt": "2026-12-31T14:30:43.487Z",
+		"checkedAt": "2027-01-01T14:56:55.789Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2102,7 +2102,7 @@
 	},
 	{
 		"id": "cashtoken-devs-tg",
-		"checkedAt": "2026-12-31T14:30:43.740Z",
+		"checkedAt": "2027-01-01T14:56:56.091Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2113,7 +2113,7 @@
 	},
 	{
 		"id": "mainnet-cash-tg",
-		"checkedAt": "2026-12-31T14:30:43.820Z",
+		"checkedAt": "2027-01-01T14:56:56.085Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2124,7 +2124,7 @@
 	},
 	{
 		"id": "libauth-devs-tg",
-		"checkedAt": "2026-12-31T14:30:43.893Z",
+		"checkedAt": "2027-01-01T14:56:56.199Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2135,7 +2135,7 @@
 	},
 	{
 		"id": "r-bchcashtokens",
-		"checkedAt": "2026-12-31T14:30:43.779Z",
+		"checkedAt": "2027-01-01T14:56:56.072Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2146,7 +2146,7 @@
 	},
 	{
 		"id": "shrimp-club-bch",
-		"checkedAt": "2026-12-31T14:30:44.031Z",
+		"checkedAt": "2027-01-01T14:56:56.321Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2157,7 +2157,7 @@
 	},
 	{
 		"id": "bitauth-ide-tg",
-		"checkedAt": "2026-12-31T14:30:44.078Z",
+		"checkedAt": "2027-01-01T14:56:56.354Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2168,7 +2168,7 @@
 	},
 	{
 		"id": "walletconnect-devs-tg",
-		"checkedAt": "2026-12-31T14:30:44.068Z",
+		"checkedAt": "2027-01-01T14:56:56.350Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2179,7 +2179,7 @@
 	},
 	{
 		"id": "bch-compilers-tg",
-		"checkedAt": "2026-12-31T14:30:44.098Z",
+		"checkedAt": "2027-01-01T14:56:56.371Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2190,7 +2190,7 @@
 	},
 	{
 		"id": "chaingraph-devs-tg",
-		"checkedAt": "2026-12-31T14:30:44.136Z",
+		"checkedAt": "2027-01-01T14:56:56.359Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2201,7 +2201,7 @@
 	},
 	{
 		"id": "bch-argentina",
-		"checkedAt": "2026-12-31T14:30:44.145Z",
+		"checkedAt": "2027-01-01T14:56:56.462Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2212,7 +2212,7 @@
 	},
 	{
 		"id": "bch-latam",
-		"checkedAt": "2026-12-31T14:30:44.211Z",
+		"checkedAt": "2027-01-01T14:56:56.471Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2223,7 +2223,7 @@
 	},
 	{
 		"id": "tokenstork-support-tg",
-		"checkedAt": "2026-12-31T14:30:44.286Z",
+		"checkedAt": "2027-01-01T14:56:56.594Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2234,7 +2234,7 @@
 	},
 	{
 		"id": "bch-webring",
-		"checkedAt": "2026-12-31T14:30:44.958Z",
+		"checkedAt": "2027-01-01T14:56:57.284Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2245,7 +2245,7 @@
 	},
 	{
 		"id": "bch-1-hackcelerator",
-		"checkedAt": "2026-12-31T14:30:44.228Z",
+		"checkedAt": "2027-01-01T14:56:56.568Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2256,7 +2256,7 @@
 	},
 	{
 		"id": "bch-bliss",
-		"checkedAt": "2026-12-31T14:30:44.420Z",
+		"checkedAt": "2027-01-01T14:56:56.816Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2267,7 +2267,7 @@
 	},
 	{
 		"id": "cash3-conference",
-		"checkedAt": "2026-12-31T14:30:45.610Z",
+		"checkedAt": "2027-01-01T14:56:57.980Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2278,7 +2278,7 @@
 	},
 	{
 		"id": "bch-city",
-		"checkedAt": "2026-12-31T14:30:45.146Z",
+		"checkedAt": "2027-01-01T14:56:57.051Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2289,7 +2289,7 @@
 	},
 	{
 		"id": "bch-global-meetups",
-		"checkedAt": "2026-12-31T14:30:44.596Z",
+		"checkedAt": "2027-01-01T14:56:57.030Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2300,7 +2300,7 @@
 	},
 	{
 		"id": "tokyo-bch-meetup",
-		"checkedAt": "2026-12-31T14:30:44.874Z",
+		"checkedAt": "2027-01-01T14:56:57.405Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2311,7 +2311,7 @@
 	},
 	{
 		"id": "darmstadt-bch-meetup",
-		"checkedAt": "2026-12-31T14:30:44.402Z",
+		"checkedAt": "2027-01-01T14:56:56.814Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2322,7 +2322,7 @@
 	},
 	{
 		"id": "fullstack-cash-api",
-		"checkedAt": "2026-12-31T14:30:44.613Z",
+		"checkedAt": "2027-01-01T14:56:56.892Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2333,7 +2333,7 @@
 	},
 	{
 		"id": "fountainhead-cash",
-		"checkedAt": "2026-12-31T14:30:44.716Z",
+		"checkedAt": "2027-01-01T14:56:57.123Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2344,7 +2344,7 @@
 	},
 	{
 		"id": "actorforth",
-		"checkedAt": "2026-12-31T14:30:45.060Z",
+		"checkedAt": "2027-01-01T14:56:57.441Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2355,7 +2355,7 @@
 	},
 	{
 		"id": "getblock-io",
-		"checkedAt": "2026-12-31T14:30:44.675Z",
+		"checkedAt": "2027-01-01T14:56:57.059Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2366,7 +2366,7 @@
 	},
 	{
 		"id": "coinremitter",
-		"checkedAt": "2026-12-31T14:30:44.731Z",
+		"checkedAt": "2027-01-01T14:56:57.006Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2377,10 +2377,10 @@
 	},
 	{
 		"id": "bitsocket-fountainhead",
-		"checkedAt": "2026-12-31T14:30:44.880Z",
+		"checkedAt": "2027-01-01T14:56:57.153Z",
 		"httpStatus": null,
 		"error": "ECONNRESET",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2388,10 +2388,10 @@
 	},
 	{
 		"id": "insomnia-cash",
-		"checkedAt": "2026-12-31T14:30:44.873Z",
+		"checkedAt": "2027-01-01T14:56:57.226Z",
 		"httpStatus": null,
 		"error": "ECONNRESET",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2399,7 +2399,7 @@
 	},
 	{
 		"id": "watchtower-cash",
-		"checkedAt": "2026-12-31T14:30:45.323Z",
+		"checkedAt": "2027-01-01T14:56:57.583Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2410,7 +2410,7 @@
 	},
 	{
 		"id": "cashscript",
-		"checkedAt": "2026-12-31T14:30:45.520Z",
+		"checkedAt": "2027-01-01T14:56:57.795Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2421,7 +2421,7 @@
 	},
 	{
 		"id": "cashscript-playground",
-		"checkedAt": "2026-12-31T14:30:45.511Z",
+		"checkedAt": "2027-01-01T14:56:57.940Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2432,10 +2432,10 @@
 	},
 	{
 		"id": "bitauth-ide",
-		"checkedAt": "2026-12-31T14:30:45.515Z",
+		"checkedAt": "2027-01-01T14:56:57.892Z",
 		"httpStatus": 402,
 		"error": null,
-		"failures": 22,
+		"failures": 23,
 		"lastCommit": "2025-09-05T17:52:34Z",
 		"lastRelease": null,
 		"archived": false,
@@ -2443,7 +2443,7 @@
 	},
 	{
 		"id": "spedn",
-		"checkedAt": "2026-12-31T14:30:45.605Z",
+		"checkedAt": "2027-01-01T14:56:59.344Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2454,7 +2454,7 @@
 	},
 	{
 		"id": "meep",
-		"checkedAt": "2026-12-31T14:30:46.176Z",
+		"checkedAt": "2027-01-01T14:56:58.355Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2465,7 +2465,7 @@
 	},
 	{
 		"id": "iguana",
-		"checkedAt": "2026-12-31T14:30:46.077Z",
+		"checkedAt": "2027-01-01T14:56:58.474Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2476,7 +2476,7 @@
 	},
 	{
 		"id": "vscode-cashscript",
-		"checkedAt": "2026-12-31T14:30:45.965Z",
+		"checkedAt": "2027-01-01T14:56:58.236Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2487,7 +2487,7 @@
 	},
 	{
 		"id": "nexops",
-		"checkedAt": "2026-12-31T14:30:46.121Z",
+		"checkedAt": "2027-01-01T14:56:58.446Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2498,7 +2498,7 @@
 	},
 	{
 		"id": "opencashdao",
-		"checkedAt": "2026-12-31T14:30:46.553Z",
+		"checkedAt": "2027-01-01T14:56:58.898Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2509,7 +2509,7 @@
 	},
 	{
 		"id": "jedex",
-		"checkedAt": "2026-12-31T14:30:46.552Z",
+		"checkedAt": "2027-01-01T14:56:58.986Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2520,7 +2520,7 @@
 	},
 	{
 		"id": "quantumroot",
-		"checkedAt": "2026-12-31T14:30:46.086Z",
+		"checkedAt": "2027-01-01T14:56:58.509Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2531,7 +2531,7 @@
 	},
 	{
 		"id": "cashfusion",
-		"checkedAt": "2026-12-31T14:30:47.893Z",
+		"checkedAt": "2027-01-01T14:57:00.195Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2542,10 +2542,10 @@
 	},
 	{
 		"id": "cashshuffle",
-		"checkedAt": "2026-12-31T14:30:45.965Z",
+		"checkedAt": "2027-01-01T14:56:58.236Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 96,
+		"failures": 97,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2553,7 +2553,7 @@
 	},
 	{
 		"id": "cashaddr",
-		"checkedAt": "2026-12-31T14:30:46.023Z",
+		"checkedAt": "2027-01-01T14:56:58.307Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2564,10 +2564,10 @@
 	},
 	{
 		"id": "cashaccounts",
-		"checkedAt": "2026-12-31T14:30:46.117Z",
+		"checkedAt": "2027-01-01T14:56:58.430Z",
 		"httpStatus": null,
 		"error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2575,7 +2575,7 @@
 	},
 	{
 		"id": "cashtokens-protocol",
-		"checkedAt": "2026-12-31T14:30:46.656Z",
+		"checkedAt": "2027-01-01T14:56:59.010Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2586,7 +2586,7 @@
 	},
 	{
 		"id": "bcmr",
-		"checkedAt": "2026-12-31T14:30:46.697Z",
+		"checkedAt": "2027-01-01T14:56:59.158Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2597,7 +2597,7 @@
 	},
 	{
 		"id": "price-oracle-spec",
-		"checkedAt": "2026-12-31T14:30:46.484Z",
+		"checkedAt": "2027-01-01T14:56:58.741Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2608,10 +2608,10 @@
 	},
 	{
 		"id": "electrum-cash-protocol",
-		"checkedAt": "2026-12-31T14:30:56.320Z",
+		"checkedAt": "2027-01-01T14:57:08.911Z",
 		"httpStatus": null,
 		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2619,10 +2619,10 @@
 	},
 	{
 		"id": "cashid",
-		"checkedAt": "2026-12-31T14:30:46.250Z",
+		"checkedAt": "2027-01-01T14:56:58.604Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2630,7 +2630,7 @@
 	},
 	{
 		"id": "bip-70",
-		"checkedAt": "2026-12-31T14:30:46.554Z",
+		"checkedAt": "2027-01-01T14:56:58.940Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2641,7 +2641,7 @@
 	},
 	{
 		"id": "slp",
-		"checkedAt": "2026-12-31T14:30:47.458Z",
+		"checkedAt": "2027-01-01T14:56:59.752Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2652,7 +2652,7 @@
 	},
 	{
 		"id": "memo-protocol",
-		"checkedAt": "2026-12-31T14:30:47.107Z",
+		"checkedAt": "2027-01-01T14:56:59.492Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2663,7 +2663,7 @@
 	},
 	{
 		"id": "wizardconnect",
-		"checkedAt": "2026-12-31T14:30:46.803Z",
+		"checkedAt": "2027-01-01T14:56:59.271Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2674,7 +2674,7 @@
 	},
 	{
 		"id": "bitcann",
-		"checkedAt": "2026-12-31T14:30:47.339Z",
+		"checkedAt": "2027-01-01T14:57:00.010Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2685,7 +2685,7 @@
 	},
 	{
 		"id": "blockchair",
-		"checkedAt": "2026-12-31T14:30:47.070Z",
+		"checkedAt": "2027-01-01T14:56:59.566Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2696,7 +2696,7 @@
 	},
 	{
 		"id": "salemkode-explorer",
-		"checkedAt": "2026-12-31T14:30:47.195Z",
+		"checkedAt": "2027-01-01T14:56:59.766Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2707,7 +2707,7 @@
 	},
 	{
 		"id": "3xpl",
-		"checkedAt": "2026-12-31T14:30:47.084Z",
+		"checkedAt": "2027-01-01T14:56:59.558Z",
 		"httpStatus": 429,
 		"error": null,
 		"failures": 0,
@@ -2718,7 +2718,7 @@
 	},
 	{
 		"id": "bu-explorer",
-		"checkedAt": "2026-12-31T14:30:47.110Z",
+		"checkedAt": "2027-01-01T14:56:59.455Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2729,7 +2729,7 @@
 	},
 	{
 		"id": "coin-dance-explorer",
-		"checkedAt": "2026-12-31T14:30:50.503Z",
+		"checkedAt": "2027-01-01T14:57:02.168Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2740,7 +2740,7 @@
 	},
 	{
 		"id": "electroncash-de-explorer",
-		"checkedAt": "2026-12-31T14:30:47.644Z",
+		"checkedAt": "2027-01-01T14:56:59.988Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2751,10 +2751,10 @@
 	},
 	{
 		"id": "bch-explorer",
-		"checkedAt": "2026-12-31T14:30:57.319Z",
+		"checkedAt": "2027-01-01T14:57:09.910Z",
 		"httpStatus": null,
 		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 12,
+		"failures": 13,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2762,10 +2762,10 @@
 	},
 	{
 		"id": "bitcoin-verde-explorer",
-		"checkedAt": "2026-12-31T14:30:47.254Z",
+		"checkedAt": "2027-01-01T14:56:59.733Z",
 		"httpStatus": null,
 		"error": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2773,7 +2773,7 @@
 	},
 	{
 		"id": "blockchain-com-explorer",
-		"checkedAt": "2026-12-31T14:30:48.919Z",
+		"checkedAt": "2027-01-01T14:57:00.501Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2784,18 +2784,18 @@
 	},
 	{
 		"id": "imaginary-cash-chipnet",
-		"checkedAt": "2026-12-31T14:30:48.893Z",
-		"httpStatus": 200,
-		"error": null,
-		"failures": 0,
+		"checkedAt": "2027-01-01T14:57:14.754Z",
+		"httpStatus": null,
+		"error": "TimeoutError",
+		"failures": 1,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
-		"state": "alive"
+		"state": "unknown"
 	},
 	{
 		"id": "chaingraph-chipnet",
-		"checkedAt": "2026-12-31T14:30:47.493Z",
+		"checkedAt": "2027-01-01T14:56:59.882Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2806,7 +2806,7 @@
 	},
 	{
 		"id": "bch-ninja-chipnet",
-		"checkedAt": "2026-12-31T14:30:47.554Z",
+		"checkedAt": "2027-01-01T14:56:59.929Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2817,21 +2817,21 @@
 	},
 	{
 		"id": "loping-net-chipnet",
-		"checkedAt": "2026-12-31T14:30:47.895Z",
+		"checkedAt": "2027-01-01T14:57:00.318Z",
 		"httpStatus": null,
 		"error": "ETIMEDOUT",
-		"failures": 1,
+		"failures": 2,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
-		"state": "unknown"
+		"state": "dead"
 	},
 	{
 		"id": "electroncash-de-testnet",
-		"checkedAt": "2026-12-31T14:30:52.349Z",
+		"checkedAt": "2027-01-01T14:57:04.478Z",
 		"httpStatus": null,
 		"error": "TypeError",
-		"failures": 54,
+		"failures": 55,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2839,7 +2839,7 @@
 	},
 	{
 		"id": "tx-street",
-		"checkedAt": "2026-12-31T14:30:47.981Z",
+		"checkedAt": "2027-01-01T14:57:00.092Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2850,7 +2850,7 @@
 	},
 	{
 		"id": "slp-token-explorer",
-		"checkedAt": "2026-12-31T14:30:47.956Z",
+		"checkedAt": "2027-01-01T14:57:00.205Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2861,7 +2861,7 @@
 	},
 	{
 		"id": "smartbch-explorer",
-		"checkedAt": "2026-12-31T14:30:48.186Z",
+		"checkedAt": "2027-01-01T14:57:00.275Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2872,7 +2872,7 @@
 	},
 	{
 		"id": "cashflow-dev",
-		"checkedAt": "2026-12-31T14:30:48.705Z",
+		"checkedAt": "2027-01-01T14:57:01.009Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2883,7 +2883,7 @@
 	},
 	{
 		"id": "paytaca-explorer",
-		"checkedAt": "2026-12-31T14:30:48.753Z",
+		"checkedAt": "2027-01-01T14:57:01.165Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2894,7 +2894,7 @@
 	},
 	{
 		"id": "electrum-cash-npm",
-		"checkedAt": "2026-12-31T14:30:48.728Z",
+		"checkedAt": "2027-01-01T14:57:00.390Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2905,10 +2905,10 @@
 	},
 	{
 		"id": "bitdb-bitsocket",
-		"checkedAt": "2026-12-31T14:30:49.861Z",
+		"checkedAt": "2027-01-01T14:57:01.549Z",
 		"httpStatus": null,
 		"error": "TypeError",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -2916,7 +2916,7 @@
 	},
 	{
 		"id": "fulcrum",
-		"checkedAt": "2026-12-31T14:30:49.575Z",
+		"checkedAt": "2027-01-01T14:57:01.396Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2927,7 +2927,7 @@
 	},
 	{
 		"id": "rostrum",
-		"checkedAt": "2026-12-31T14:30:49.404Z",
+		"checkedAt": "2027-01-01T14:57:01.464Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2938,7 +2938,7 @@
 	},
 	{
 		"id": "dnsseeder",
-		"checkedAt": "2026-12-31T14:30:49.664Z",
+		"checkedAt": "2027-01-01T14:57:02.105Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2949,7 +2949,7 @@
 	},
 	{
 		"id": "bchaddrjs",
-		"checkedAt": "2026-12-31T14:30:49.390Z",
+		"checkedAt": "2027-01-01T14:57:01.930Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -2960,7 +2960,7 @@
 	},
 	{
 		"id": "bchutil",
-		"checkedAt": "2026-12-31T14:30:50.474Z",
+		"checkedAt": "2027-01-01T14:57:02.576Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2971,7 +2971,7 @@
 	},
 	{
 		"id": "qr-code",
-		"checkedAt": "2026-12-31T14:30:50.319Z",
+		"checkedAt": "2027-01-01T14:57:02.535Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2982,7 +2982,7 @@
 	},
 	{
 		"id": "address-conversion",
-		"checkedAt": "2026-12-31T14:30:49.937Z",
+		"checkedAt": "2027-01-01T14:57:02.285Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -2993,7 +2993,7 @@
 	},
 	{
 		"id": "tx-broadcaster",
-		"checkedAt": "2026-12-31T14:30:49.942Z",
+		"checkedAt": "2027-01-01T14:57:02.342Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3004,7 +3004,7 @@
 	},
 	{
 		"id": "googol-tbch-faucet",
-		"checkedAt": "2026-12-31T14:30:50.499Z",
+		"checkedAt": "2027-01-01T14:57:02.962Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3015,7 +3015,7 @@
 	},
 	{
 		"id": "mainnet-cash-faucet",
-		"checkedAt": "2026-12-31T14:30:50.273Z",
+		"checkedAt": "2027-01-01T14:57:02.546Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3026,7 +3026,7 @@
 	},
 	{
 		"id": "electrum-server-list",
-		"checkedAt": "2026-12-31T14:30:50.180Z",
+		"checkedAt": "2027-01-01T14:57:02.587Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3037,7 +3037,7 @@
 	},
 	{
 		"id": "bch-stack-wizard",
-		"checkedAt": "2026-12-31T14:30:50.635Z",
+		"checkedAt": "2027-01-01T14:57:02.965Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3048,7 +3048,7 @@
 	},
 	{
 		"id": "psffpp",
-		"checkedAt": "2026-12-31T14:30:50.318Z",
+		"checkedAt": "2027-01-01T14:57:02.600Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3059,7 +3059,7 @@
 	},
 	{
 		"id": "bchd",
-		"checkedAt": "2026-12-31T14:30:50.847Z",
+		"checkedAt": "2027-01-01T14:57:03.364Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3070,7 +3070,7 @@
 	},
 	{
 		"id": "bch-unlimited",
-		"checkedAt": "2026-12-31T14:30:50.687Z",
+		"checkedAt": "2027-01-01T14:57:03.035Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3081,7 +3081,7 @@
 	},
 	{
 		"id": "bch-node",
-		"checkedAt": "2026-12-31T14:30:50.455Z",
+		"checkedAt": "2027-01-01T14:57:02.776Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3092,10 +3092,10 @@
 	},
 	{
 		"id": "bitcoin-verde",
-		"checkedAt": "2026-12-31T14:30:50.898Z",
+		"checkedAt": "2027-01-01T14:57:03.406Z",
 		"httpStatus": null,
 		"error": "CERT_HAS_EXPIRED",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": "2025-06-05T14:20:55Z",
 		"lastRelease": "2025-05-16T02:04:23Z",
 		"archived": false,
@@ -3103,7 +3103,7 @@
 	},
 	{
 		"id": "knuth",
-		"checkedAt": "2026-12-31T14:30:51.019Z",
+		"checkedAt": "2027-01-01T14:57:03.414Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3114,7 +3114,7 @@
 	},
 	{
 		"id": "bchc",
-		"checkedAt": "2026-12-31T14:30:51.507Z",
+		"checkedAt": "2027-01-01T14:57:03.807Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3125,7 +3125,7 @@
 	},
 	{
 		"id": "flipstarter",
-		"checkedAt": "2026-12-31T14:30:50.781Z",
+		"checkedAt": "2027-01-01T14:57:03.088Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3136,7 +3136,7 @@
 	},
 	{
 		"id": "mecenas",
-		"checkedAt": "2026-12-31T14:30:51.742Z",
+		"checkedAt": "2027-01-01T14:57:04.217Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3147,7 +3147,7 @@
 	},
 	{
 		"id": "bmp",
-		"checkedAt": "2026-12-31T14:30:50.956Z",
+		"checkedAt": "2027-01-01T14:57:03.309Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3158,7 +3158,7 @@
 	},
 	{
 		"id": "votepeer",
-		"checkedAt": "2026-12-31T14:30:50.827Z",
+		"checkedAt": "2027-01-01T14:57:03.397Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3169,7 +3169,7 @@
 	},
 	{
 		"id": "unspent-phi",
-		"checkedAt": "2026-12-31T14:30:51.430Z",
+		"checkedAt": "2027-01-01T14:57:04.056Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3180,7 +3180,7 @@
 	},
 	{
 		"id": "craft-cash",
-		"checkedAt": "2026-12-31T14:30:50.896Z",
+		"checkedAt": "2027-01-01T14:57:03.503Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3191,7 +3191,7 @@
 	},
 	{
 		"id": "recurr",
-		"checkedAt": "2026-12-31T14:30:51.142Z",
+		"checkedAt": "2027-01-01T14:57:03.754Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3202,7 +3202,7 @@
 	},
 	{
 		"id": "fundme-cash",
-		"checkedAt": "2026-12-31T14:30:51.576Z",
+		"checkedAt": "2027-01-01T14:57:04.336Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3213,7 +3213,7 @@
 	},
 	{
 		"id": "shinobi-art-engine",
-		"checkedAt": "2026-12-31T14:30:52.069Z",
+		"checkedAt": "2027-01-01T14:57:04.590Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3224,7 +3224,7 @@
 	},
 	{
 		"id": "cashtokens-airdrop-tool",
-		"checkedAt": "2026-12-31T14:30:51.850Z",
+		"checkedAt": "2027-01-01T14:57:04.869Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3235,7 +3235,7 @@
 	},
 	{
 		"id": "bcmr-generator",
-		"checkedAt": "2026-12-31T14:30:51.868Z",
+		"checkedAt": "2027-01-01T14:57:04.602Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3246,7 +3246,7 @@
 	},
 	{
 		"id": "cashtokens-studio",
-		"checkedAt": "2026-12-31T14:30:51.761Z",
+		"checkedAt": "2027-01-01T14:57:04.367Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3257,7 +3257,7 @@
 	},
 	{
 		"id": "nft-storage",
-		"checkedAt": "2026-12-31T14:30:51.548Z",
+		"checkedAt": "2027-01-01T14:57:04.364Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3268,7 +3268,7 @@
 	},
 	{
 		"id": "tokenstork",
-		"checkedAt": "2026-12-31T14:30:54.003Z",
+		"checkedAt": "2027-01-01T14:57:05.267Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3279,7 +3279,7 @@
 	},
 	{
 		"id": "tokenburner",
-		"checkedAt": "2026-12-31T14:30:51.630Z",
+		"checkedAt": "2027-01-01T14:57:04.582Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3290,7 +3290,7 @@
 	},
 	{
 		"id": "dropship-cash",
-		"checkedAt": "2026-12-31T14:30:51.834Z",
+		"checkedAt": "2027-01-01T14:57:04.470Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3301,7 +3301,7 @@
 	},
 	{
 		"id": "cashtokens-org",
-		"checkedAt": "2026-12-31T14:30:52.236Z",
+		"checkedAt": "2027-01-01T14:57:05.125Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3312,7 +3312,7 @@
 	},
 	{
 		"id": "bitcats",
-		"checkedAt": "2026-12-31T14:30:52.040Z",
+		"checkedAt": "2027-01-01T14:57:04.765Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3323,7 +3323,7 @@
 	},
 	{
 		"id": "cashninjas",
-		"checkedAt": "2026-12-31T14:30:52.163Z",
+		"checkedAt": "2027-01-01T14:57:04.842Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3334,7 +3334,7 @@
 	},
 	{
 		"id": "bch-gurus",
-		"checkedAt": "2026-12-31T14:30:51.914Z",
+		"checkedAt": "2027-01-01T14:57:04.838Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3345,10 +3345,10 @@
 	},
 	{
 		"id": "emerald-dao",
-		"checkedAt": "2026-12-31T14:30:51.903Z",
+		"checkedAt": "2027-01-01T14:57:04.758Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3356,10 +3356,10 @@
 	},
 	{
 		"id": "shady-battlegrounds",
-		"checkedAt": "2026-12-31T14:30:52.294Z",
+		"checkedAt": "2027-01-01T14:57:05.059Z",
 		"httpStatus": null,
 		"error": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3367,7 +3367,7 @@
 	},
 	{
 		"id": "ghostwriter",
-		"checkedAt": "2026-12-31T14:30:51.994Z",
+		"checkedAt": "2027-01-01T14:57:04.845Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3378,10 +3378,10 @@
 	},
 	{
 		"id": "bch-vision-2021",
-		"checkedAt": "2026-12-31T14:30:51.994Z",
+		"checkedAt": "2027-01-01T14:57:04.765Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3389,7 +3389,7 @@
 	},
 	{
 		"id": "haniwa",
-		"checkedAt": "2026-12-31T14:30:52.064Z",
+		"checkedAt": "2027-01-01T14:57:04.847Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3400,7 +3400,7 @@
 	},
 	{
 		"id": "legendary-zombie-government",
-		"checkedAt": "2026-12-31T14:30:52.075Z",
+		"checkedAt": "2027-01-01T14:57:04.896Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3411,7 +3411,7 @@
 	},
 	{
 		"id": "reapers",
-		"checkedAt": "2026-12-31T14:30:52.150Z",
+		"checkedAt": "2027-01-01T14:57:04.975Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3422,7 +3422,7 @@
 	},
 	{
 		"id": "tokenaut",
-		"checkedAt": "2026-12-31T14:30:52.305Z",
+		"checkedAt": "2027-01-01T14:57:05.156Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3433,7 +3433,7 @@
 	},
 	{
 		"id": "pepi-nft",
-		"checkedAt": "2026-12-31T14:30:52.311Z",
+		"checkedAt": "2027-01-01T14:57:05.123Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3444,10 +3444,10 @@
 	},
 	{
 		"id": "dogecash",
-		"checkedAt": "2026-12-31T14:30:52.316Z",
+		"checkedAt": "2027-01-01T14:57:05.179Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 25,
+		"failures": 26,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3455,7 +3455,7 @@
 	},
 	{
 		"id": "wrapped-bch",
-		"checkedAt": "2026-12-31T14:30:52.279Z",
+		"checkedAt": "2027-01-01T14:57:05.138Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3466,10 +3466,10 @@
 	},
 	{
 		"id": "rbf-tokens",
-		"checkedAt": "2026-12-31T14:30:52.258Z",
+		"checkedAt": "2027-01-01T14:57:05.124Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3477,10 +3477,10 @@
 	},
 	{
 		"id": "spice-token",
-		"checkedAt": "2026-12-31T14:30:52.258Z",
+		"checkedAt": "2027-01-01T14:57:05.059Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3488,10 +3488,10 @@
 	},
 	{
 		"id": "popcorn-token",
-		"checkedAt": "2026-12-31T14:30:52.258Z",
+		"checkedAt": "2027-01-01T14:57:05.059Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3499,7 +3499,7 @@
 	},
 	{
 		"id": "bchpump",
-		"checkedAt": "2026-12-31T14:30:52.868Z",
+		"checkedAt": "2027-01-01T14:57:06.021Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3510,10 +3510,10 @@
 	},
 	{
 		"id": "pepecash-faucet",
-		"checkedAt": "2026-12-31T14:30:52.523Z",
+		"checkedAt": "2027-01-01T14:57:05.492Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3521,10 +3521,10 @@
 	},
 	{
 		"id": "dogecash-faucet",
-		"checkedAt": "2026-12-31T14:30:52.546Z",
+		"checkedAt": "2027-01-01T14:57:05.479Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3532,7 +3532,7 @@
 	},
 	{
 		"id": "token-explorer",
-		"checkedAt": "2026-12-31T14:30:52.511Z",
+		"checkedAt": "2027-01-01T14:57:05.239Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3543,10 +3543,10 @@
 	},
 	{
 		"id": "nft-viewer",
-		"checkedAt": "2026-12-31T14:30:52.337Z",
+		"checkedAt": "2027-01-01T14:57:05.262Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3554,10 +3554,10 @@
 	},
 	{
 		"id": "registry-cash",
-		"checkedAt": "2026-12-31T14:30:52.327Z",
+		"checkedAt": "2027-01-01T14:57:05.198Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3565,10 +3565,10 @@
 	},
 	{
 		"id": "cashtoken-markets",
-		"checkedAt": "2026-12-31T14:30:52.449Z",
+		"checkedAt": "2027-01-01T14:57:05.432Z",
 		"httpStatus": 503,
 		"error": null,
-		"failures": 68,
+		"failures": 69,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3576,7 +3576,7 @@
 	},
 	{
 		"id": "opentokenregistry",
-		"checkedAt": "2026-12-31T14:30:52.428Z",
+		"checkedAt": "2027-01-01T14:57:05.408Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3587,7 +3587,7 @@
 	},
 	{
 		"id": "tokenstork-registry",
-		"checkedAt": "2026-12-31T14:30:53.558Z",
+		"checkedAt": "2027-01-01T14:57:05.338Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3598,7 +3598,7 @@
 	},
 	{
 		"id": "paytaca-bcmr-indexer",
-		"checkedAt": "2026-12-31T14:30:54.322Z",
+		"checkedAt": "2027-01-01T14:57:07.323Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3609,7 +3609,7 @@
 	},
 	{
 		"id": "george-donnelly",
-		"checkedAt": "2026-12-31T14:30:52.496Z",
+		"checkedAt": "2027-01-01T14:57:05.410Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3620,7 +3620,7 @@
 	},
 	{
 		"id": "mathieu-geukens",
-		"checkedAt": "2026-12-31T14:30:52.547Z",
+		"checkedAt": "2027-01-01T14:57:05.441Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3631,10 +3631,10 @@
 	},
 	{
 		"id": "bitcoincashsite-yt",
-		"checkedAt": "2026-12-31T14:30:52.624Z",
+		"checkedAt": "2027-01-01T14:57:05.536Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3642,7 +3642,7 @@
 	},
 	{
 		"id": "bch-research",
-		"checkedAt": "2026-12-31T14:30:53.001Z",
+		"checkedAt": "2027-01-01T14:57:06.015Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3653,7 +3653,7 @@
 	},
 	{
 		"id": "bch-node-tg",
-		"checkedAt": "2026-12-31T14:30:52.799Z",
+		"checkedAt": "2027-01-01T14:57:05.701Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3664,7 +3664,7 @@
 	},
 	{
 		"id": "panmoni-tg",
-		"checkedAt": "2026-12-31T14:30:52.795Z",
+		"checkedAt": "2027-01-01T14:57:05.733Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3675,7 +3675,7 @@
 	},
 	{
 		"id": "real-bitcoin-cash",
-		"checkedAt": "2026-12-31T14:30:52.999Z",
+		"checkedAt": "2027-01-01T14:57:05.951Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3686,7 +3686,7 @@
 	},
 	{
 		"id": "yt-mrzwets",
-		"checkedAt": "2026-12-31T14:30:53.036Z",
+		"checkedAt": "2027-01-01T14:57:05.765Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3697,10 +3697,10 @@
 	},
 	{
 		"id": "yt-paytaca",
-		"checkedAt": "2026-12-31T14:30:52.917Z",
+		"checkedAt": "2027-01-01T14:57:05.637Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3708,7 +3708,7 @@
 	},
 	{
 		"id": "yt-generalprotocols",
-		"checkedAt": "2026-12-31T14:30:53.124Z",
+		"checkedAt": "2027-01-01T14:57:05.915Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3719,7 +3719,7 @@
 	},
 	{
 		"id": "casualbch",
-		"checkedAt": "2026-12-31T14:30:53.708Z",
+		"checkedAt": "2027-01-01T14:57:06.119Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3730,7 +3730,7 @@
 	},
 	{
 		"id": "bch-podcast",
-		"checkedAt": "2026-12-31T14:30:53.070Z",
+		"checkedAt": "2027-01-01T14:57:05.804Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3741,7 +3741,7 @@
 	},
 	{
 		"id": "yt-bchnetwork",
-		"checkedAt": "2026-12-31T14:30:53.190Z",
+		"checkedAt": "2027-01-01T14:57:05.923Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3752,10 +3752,10 @@
 	},
 	{
 		"id": "yt-rayusesbch",
-		"checkedAt": "2026-12-31T14:30:53.146Z",
+		"checkedAt": "2027-01-01T14:57:05.934Z",
 		"httpStatus": 404,
 		"error": null,
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3763,10 +3763,10 @@
 	},
 	{
 		"id": "bitcoincashtv",
-		"checkedAt": "2026-12-31T14:30:53.070Z",
+		"checkedAt": "2027-01-01T14:57:05.915Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3774,7 +3774,7 @@
 	},
 	{
 		"id": "gp-spaces",
-		"checkedAt": "2026-12-31T14:30:53.625Z",
+		"checkedAt": "2027-01-01T14:57:06.396Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3785,7 +3785,7 @@
 	},
 	{
 		"id": "paytaca-talks",
-		"checkedAt": "2026-12-31T14:30:53.493Z",
+		"checkedAt": "2027-01-01T14:57:06.198Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3796,7 +3796,7 @@
 	},
 	{
 		"id": "la-economia-p2p",
-		"checkedAt": "2026-12-31T14:30:53.329Z",
+		"checkedAt": "2027-01-01T14:57:06.273Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3807,7 +3807,7 @@
 	},
 	{
 		"id": "bitcoinprotocol-org",
-		"checkedAt": "2026-12-31T14:30:53.672Z",
+		"checkedAt": "2027-01-01T14:57:06.443Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3818,7 +3818,7 @@
 	},
 	{
 		"id": "bitcoincash-org",
-		"checkedAt": "2026-12-31T14:30:54.051Z",
+		"checkedAt": "2027-01-01T14:57:07.086Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3829,10 +3829,10 @@
 	},
 	{
 		"id": "helpme-cash",
-		"checkedAt": "2026-12-31T14:30:53.916Z",
+		"checkedAt": "2027-01-01T14:57:06.359Z",
 		"httpStatus": null,
 		"error": "ERR_TLS_CERT_ALTNAME_INVALID",
-		"failures": 17,
+		"failures": 18,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3840,7 +3840,7 @@
 	},
 	{
 		"id": "developers-cash",
-		"checkedAt": "2026-12-31T14:30:54.798Z",
+		"checkedAt": "2027-01-01T14:57:07.550Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3851,7 +3851,7 @@
 	},
 	{
 		"id": "bch-info",
-		"checkedAt": "2026-12-31T14:30:53.786Z",
+		"checkedAt": "2027-01-01T14:57:06.507Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3862,7 +3862,7 @@
 	},
 	{
 		"id": "awesomebch",
-		"checkedAt": "2026-12-31T14:30:54.180Z",
+		"checkedAt": "2027-01-01T14:57:06.927Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3873,7 +3873,7 @@
 	},
 	{
 		"id": "bchfaq",
-		"checkedAt": "2026-12-31T14:30:53.944Z",
+		"checkedAt": "2027-01-01T14:57:06.631Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3884,7 +3884,7 @@
 	},
 	{
 		"id": "bmap-app",
-		"checkedAt": "2026-12-31T14:30:53.889Z",
+		"checkedAt": "2027-01-01T14:57:06.459Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3895,7 +3895,7 @@
 	},
 	{
 		"id": "whybitcoincash",
-		"checkedAt": "2026-12-31T14:30:54.080Z",
+		"checkedAt": "2027-01-01T14:57:06.636Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3906,7 +3906,7 @@
 	},
 	{
 		"id": "best-bch-wallets",
-		"checkedAt": "2026-12-31T14:30:54.073Z",
+		"checkedAt": "2027-01-01T14:57:06.735Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3917,7 +3917,7 @@
 	},
 	{
 		"id": "accept-bch-initiative",
-		"checkedAt": "2026-12-31T14:30:54.067Z",
+		"checkedAt": "2027-01-01T14:57:06.713Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3928,7 +3928,7 @@
 	},
 	{
 		"id": "btc-vs-bch-energy",
-		"checkedAt": "2026-12-31T14:30:54.811Z",
+		"checkedAt": "2027-01-01T14:57:07.304Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3939,7 +3939,7 @@
 	},
 	{
 		"id": "elbitcoin",
-		"checkedAt": "2026-12-31T14:30:54.350Z",
+		"checkedAt": "2027-01-01T14:57:06.703Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3950,10 +3950,10 @@
 	},
 	{
 		"id": "bitcoincash-network",
-		"checkedAt": "2026-12-31T14:31:04.311Z",
+		"checkedAt": "2027-01-01T14:57:16.903Z",
 		"httpStatus": null,
 		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3961,7 +3961,7 @@
 	},
 	{
 		"id": "bchgang",
-		"checkedAt": "2026-12-31T14:30:55.072Z",
+		"checkedAt": "2027-01-01T14:57:07.593Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3972,10 +3972,10 @@
 	},
 	{
 		"id": "discover-cash",
-		"checkedAt": "2026-12-31T14:31:04.311Z",
+		"checkedAt": "2027-01-01T14:57:07.427Z",
 		"httpStatus": null,
-		"error": "UND_ERR_CONNECT_TIMEOUT",
-		"failures": 6,
+		"error": "UND_ERR_SOCKET",
+		"failures": 7,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -3983,7 +3983,7 @@
 	},
 	{
 		"id": "keepbitcoinfree-bch-dev",
-		"checkedAt": "2026-12-31T14:30:55.318Z",
+		"checkedAt": "2027-01-01T14:57:08.601Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -3994,7 +3994,7 @@
 	},
 	{
 		"id": "eatbch",
-		"checkedAt": "2026-12-31T14:30:54.681Z",
+		"checkedAt": "2027-01-01T14:57:07.359Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4005,10 +4005,10 @@
 	},
 	{
 		"id": "whitepaper",
-		"checkedAt": "2026-12-31T14:30:54.322Z",
+		"checkedAt": "2027-01-01T14:57:07.304Z",
 		"httpStatus": null,
 		"error": "no-url",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4016,7 +4016,7 @@
 	},
 	{
 		"id": "letter-from-ceo",
-		"checkedAt": "2026-12-31T14:30:54.845Z",
+		"checkedAt": "2027-01-01T14:57:07.721Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4027,7 +4027,7 @@
 	},
 	{
 		"id": "whitepaper-visualized",
-		"checkedAt": "2026-12-31T14:30:54.571Z",
+		"checkedAt": "2027-01-01T14:57:07.602Z",
 		"httpStatus": 429,
 		"error": null,
 		"failures": 0,
@@ -4038,7 +4038,7 @@
 	},
 	{
 		"id": "coin-dance",
-		"checkedAt": "2026-12-31T14:30:54.579Z",
+		"checkedAt": "2027-01-01T14:57:07.376Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4049,7 +4049,7 @@
 	},
 	{
 		"id": "bitcoinfees-cash",
-		"checkedAt": "2026-12-31T14:30:54.651Z",
+		"checkedAt": "2027-01-01T14:57:07.479Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4060,10 +4060,10 @@
 	},
 	{
 		"id": "fork-lol",
-		"checkedAt": "2026-12-31T14:30:54.781Z",
+		"checkedAt": "2027-01-01T14:57:07.648Z",
 		"httpStatus": null,
 		"error": "ERR_TLS_CERT_ALTNAME_INVALID",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4071,7 +4071,7 @@
 	},
 	{
 		"id": "jochen-hoenicke",
-		"checkedAt": "2026-12-31T14:30:55.079Z",
+		"checkedAt": "2027-01-01T14:57:08.021Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4082,10 +4082,10 @@
 	},
 	{
 		"id": "cashfusion-stats",
-		"checkedAt": "2026-12-31T14:30:55.109Z",
+		"checkedAt": "2027-01-01T14:57:07.928Z",
 		"httpStatus": null,
 		"error": "ERR_TLS_CERT_ALTNAME_INVALID",
-		"failures": 31,
+		"failures": 32,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4093,7 +4093,7 @@
 	},
 	{
 		"id": "cashnodes",
-		"checkedAt": "2026-12-31T14:30:55.225Z",
+		"checkedAt": "2027-01-01T14:57:08.094Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4104,10 +4104,10 @@
 	},
 	{
 		"id": "bch-gg",
-		"checkedAt": "2026-12-31T14:30:55.003Z",
+		"checkedAt": "2027-01-01T14:57:07.849Z",
 		"httpStatus": null,
 		"error": "redirects to perabet14.com",
-		"failures": 90,
+		"failures": 91,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4115,7 +4115,7 @@
 	},
 	{
 		"id": "tx-watch",
-		"checkedAt": "2026-12-31T14:30:55.071Z",
+		"checkedAt": "2027-01-01T14:57:07.912Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4126,7 +4126,7 @@
 	},
 	{
 		"id": "bch-notary",
-		"checkedAt": "2026-12-31T14:30:55.268Z",
+		"checkedAt": "2027-01-01T14:57:08.016Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4137,7 +4137,7 @@
 	},
 	{
 		"id": "bitcoin-com-tools",
-		"checkedAt": "2026-12-31T14:30:55.911Z",
+		"checkedAt": "2027-01-01T14:57:08.852Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4148,7 +4148,7 @@
 	},
 	{
 		"id": "flipstarters-overview",
-		"checkedAt": "2026-12-31T14:30:55.289Z",
+		"checkedAt": "2027-01-01T14:57:08.305Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4159,7 +4159,7 @@
 	},
 	{
 		"id": "coinrabbit",
-		"checkedAt": "2026-12-31T14:30:55.479Z",
+		"checkedAt": "2027-01-01T14:57:08.402Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4170,7 +4170,7 @@
 	},
 	{
 		"id": "nexo",
-		"checkedAt": "2026-12-31T14:30:55.167Z",
+		"checkedAt": "2027-01-01T14:57:08.609Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4181,7 +4181,7 @@
 	},
 	{
 		"id": "bitcoin-india",
-		"checkedAt": "2026-12-31T14:30:55.228Z",
+		"checkedAt": "2027-01-01T14:57:08.161Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4192,7 +4192,7 @@
 	},
 	{
 		"id": "antpool",
-		"checkedAt": "2026-12-31T14:30:56.445Z",
+		"checkedAt": "2027-01-01T14:57:09.367Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4203,7 +4203,7 @@
 	},
 	{
 		"id": "viabtc",
-		"checkedAt": "2026-12-31T14:30:55.746Z",
+		"checkedAt": "2027-01-01T14:57:08.727Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4214,7 +4214,7 @@
 	},
 	{
 		"id": "f2pool",
-		"checkedAt": "2026-12-31T14:30:56.016Z",
+		"checkedAt": "2027-01-01T14:57:08.783Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4225,10 +4225,10 @@
 	},
 	{
 		"id": "btc-com",
-		"checkedAt": "2026-12-31T14:30:55.316Z",
+		"checkedAt": "2027-01-01T14:57:08.380Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4236,10 +4236,10 @@
 	},
 	{
 		"id": "btc-top",
-		"checkedAt": "2026-12-31T14:30:55.327Z",
+		"checkedAt": "2027-01-01T14:57:08.400Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4247,10 +4247,10 @@
 	},
 	{
 		"id": "bitcoin-com-pool",
-		"checkedAt": "2026-12-31T14:31:10.319Z",
+		"checkedAt": "2027-01-01T14:57:23.401Z",
 		"httpStatus": null,
 		"error": "TimeoutError",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4258,7 +4258,7 @@
 	},
 	{
 		"id": "poolin",
-		"checkedAt": "2026-12-31T14:30:55.376Z",
+		"checkedAt": "2027-01-01T14:57:08.502Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -4269,7 +4269,7 @@
 	},
 	{
 		"id": "mining-dutch",
-		"checkedAt": "2026-12-31T14:30:55.736Z",
+		"checkedAt": "2027-01-01T14:57:08.909Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4280,7 +4280,7 @@
 	},
 	{
 		"id": "prohashing",
-		"checkedAt": "2026-12-31T14:30:55.753Z",
+		"checkedAt": "2027-01-01T14:57:08.926Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4291,7 +4291,7 @@
 	},
 	{
 		"id": "p2pool",
-		"checkedAt": "2026-12-31T14:30:56.362Z",
+		"checkedAt": "2027-01-01T14:57:09.400Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4302,10 +4302,10 @@
 	},
 	{
 		"id": "huobipool",
-		"checkedAt": "2026-12-31T14:30:55.830Z",
+		"checkedAt": "2027-01-01T14:57:08.777Z",
 		"httpStatus": null,
 		"error": "ENOTFOUND",
-		"failures": 97,
+		"failures": 98,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4313,7 +4313,7 @@
 	},
 	{
 		"id": "spiderpool",
-		"checkedAt": "2026-12-31T14:30:55.902Z",
+		"checkedAt": "2027-01-01T14:57:08.933Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
@@ -4324,7 +4324,7 @@
 	},
 	{
 		"id": "foundryusapool",
-		"checkedAt": "2026-12-31T14:30:55.868Z",
+		"checkedAt": "2027-01-01T14:57:08.827Z",
 		"httpStatus": 403,
 		"error": null,
 		"failures": 0,
@@ -4335,10 +4335,10 @@
 	},
 	{
 		"id": "solomining",
-		"checkedAt": "2026-12-31T14:31:10.869Z",
+		"checkedAt": "2027-01-01T14:57:23.827Z",
 		"httpStatus": null,
 		"error": "TimeoutError",
-		"failures": 93,
+		"failures": 94,
 		"lastCommit": null,
 		"lastRelease": null,
 		"archived": false,
@@ -4346,7 +4346,7 @@
 	},
 	{
 		"id": "binancepool",
-		"checkedAt": "2026-12-31T14:30:56.360Z",
+		"checkedAt": "2027-01-01T14:57:09.401Z",
 		"httpStatus": 202,
 		"error": null,
 		"failures": 0,
@@ -4357,7 +4357,7 @@
 	},
 	{
 		"id": "asicseer-pool",
-		"checkedAt": "2026-12-31T14:30:57.062Z",
+		"checkedAt": "2027-01-01T14:57:09.732Z",
 		"httpStatus": 200,
 		"error": null,
 		"failures": 0,
