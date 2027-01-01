@@ -3,9 +3,6 @@ metadata:
   title: "What Is Bitcoin Cash (BCH)? A Plain-English Guide"
   description: "Bitcoin Cash (BCH) is peer-to-peer electronic cash: a proof-of-work chain that split from Bitcoin in 2017 to keep fees low with bigger blocks."
 
-# Shown under the title. Bump it when the copy changes.
-verified: 2027-01-01
-
 hero:
   chip: Start here
   title: What is Bitcoin Cash?

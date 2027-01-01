@@ -25,7 +25,9 @@ interface Props {
 
 const { copy, translation = null } = Astro.props;
 const metadata = { ...copy.metadata, ignoreTitleTemplate: true };
-const verified = new Date(copy.verified);
+// The date this page's figures were last checked. scripts/verify-due.mjs
+// reads it from here, so it must stay a literal (WhatIsAUtxoPage.astro).
+const verified = new Date("2027-01-01");
 
 type Spec = { label: string; figure: string; description: string };
 type Link = { text: string; description: string; url: string };
