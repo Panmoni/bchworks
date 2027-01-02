@@ -1043,6 +1043,14 @@
 			"reviewer": "George Donnelly"
 		}
 	},
+	"guanaco-gua": {
+		"description": {
+			"text": "CashToken fungible de Guanaco, un exchange descentralizado sin custodia en Bitcoin Cash.",
+			"sourceHash": "0a1e259dc6399d02",
+			"status": "machine",
+			"translator": "Guanaco Team"
+		}
+	},
 	"guanaco": {
 		"description": {
 			"text": "DEX y protocolo de liquidez sin custodia en Bitcoin Cash.",
