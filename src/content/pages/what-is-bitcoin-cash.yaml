@@ -84,7 +84,7 @@ useIt:
       url: /onboard
       action: Get started
     - title: Compare wallets
-      description: Every BCH wallet for Android, iPhone, desktop and hardware, with CashTokens support, custody and last release date listed.
+      description: Every BCH wallet we track, for Android, iPhone, desktop and hardware, with CashTokens support, custody and last release date listed.
       icon: tabler:stack-2
       url: /wallet
       action: Compare wallets
@@ -120,7 +120,7 @@ tokens:
       url: /cashtokens
       action: Read about CashTokens
     - title: Upgrades
-      description: Every network upgrade from the 2017 fork to May 2027, with what changed and what it enabled.
+      description: Every network upgrade from the 2017 fork to the May 2027 one, which is not decided yet. What changed, and what it enabled.
       icon: tabler:trending-up
       url: /upgrades
       action: See the upgrade record
