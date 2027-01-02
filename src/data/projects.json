@@ -757,6 +757,13 @@
 		"verified": "2026-09-26"
 	},
 	{
+		"id": "acechange",
+		"title": "AceChange",
+		"description": "Anonymous wallet-to-wallet swap.",
+		"url": "https://www.acechange.io/swap-crypto/",
+		"categories": ["buy:swap"]
+	},
+	{
 		"id": "swapzone",
 		"title": "Swapzone",
 		"description": "Crypto swap aggregator.",
