@@ -1,0 +1,18 @@
+metadata:
+  title: Grupos y meetups de la comunidad de Bitcoin Cash por país
+  description: 'Encuentra un grupo de Bitcoin Cash cerca de ti: meetups locales de BCH, grupos estudiantiles y sesiones de desarrollo en línea, por país y con actividad reciente comprobada.'
+hero:
+  title: Grupos de la comunidad de Bitcoin Cash
+  subtitle: Conoce a personas que usan BCH y desarrollan con él, cerca de ti o en línea.
+groups:
+  title: Grupos por país
+  subtitle: Incluimos un grupo solo si su enlace funciona y encontramos actividad de los 90 días anteriores a la revisión. La fecha de cada tarjeta es el día de esa revisión.
+  online: En línea
+cta:
+  title: ¿Organizas un grupo de BCH?
+  subtitle: Envíanos su enlace y la fecha de tu último evento, y lo revisaremos.
+  action: Contarnos sobre el grupo
+translation:
+  sourceHash: 03144b7763dfb73b
+  status: machine
+  translator: Claude

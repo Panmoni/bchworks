@@ -43,6 +43,8 @@ const sanitize = (
 		icon: data.icon || undefined,
 		url: data.url || undefined,
 		verified: data.verified,
+		status: data.status,
+		country: data.country,
 		state,
 	};
 };

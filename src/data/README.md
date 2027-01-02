@@ -31,6 +31,16 @@ yellow within 14 days, oldest first. Limit it to one group with `--group`, e.g.
 `pnpm verify:due --group opcodes`; `--help` lists the groups. Translations are
 left out: they follow their English entry.
 
+## Community groups
+
+`/community` lists the `community:group` projects whose `status` is `active`,
+under their `country` (an ISO 3166-1 code; leave it out for an online group).
+Before you bump `verified` on one, find a dated event or post from the last 90
+days, because the page promises that. If there is none, set `status` to
+`verify`: the group leaves the page but stays in the directory. If the group is
+gone, set `deprecated`. Open the link yourself: meetup.com answers 200 for a
+deleted group, so the daily health check calls it alive.
+
 ## Daily refresh
 
 `.github/workflows/refresh-data.yml` runs the scripts at 06:17 UTC and

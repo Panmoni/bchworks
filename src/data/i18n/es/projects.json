@@ -1880,6 +1880,30 @@
 			"reviewer": "George Donnelly"
 		}
 	},
+	"bch-nigeria": {
+		"description": {
+			"text": "Talleres de BCH, sesiones para desarrolladores y un centro en Jimeta, Nigeria",
+			"sourceHash": "94d65a8b68224d8f",
+			"status": "machine",
+			"translator": "Claude"
+		}
+	},
+	"campus-connect": {
+		"description": {
+			"text": "Talleres y meetups de BCH organizados por estudiantes en universidades nigerianas",
+			"sourceHash": "f14ea6da3cf83ee0",
+			"status": "machine",
+			"translator": "Claude"
+		}
+	},
+	"bch-builders-lab": {
+		"description": {
+			"text": "Sesiones de desarrollo en línea para quienes crean aplicaciones de BCH",
+			"sourceHash": "6abfa1512604c714",
+			"status": "machine",
+			"translator": "Claude"
+		}
+	},
 	"fullstack-cash-api": {
 		"description": {
 			"text": "Blockchain de BCH como servicio.",

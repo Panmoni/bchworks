@@ -1,0 +1,19 @@
+# Copy for src/pages/community.astro.
+metadata:
+  title: "Bitcoin Cash Community Groups and Meetups by Country"
+  description: "Find a Bitcoin Cash group near you: local BCH meetups, student groups and online builder sessions, listed by country and checked for recent activity."
+
+hero:
+  title: Bitcoin Cash community groups
+  subtitle: Meet people who use BCH and build on it, near you or online.
+
+groups:
+  title: Groups by country
+  subtitle: We list a group only if its link works and we found activity from the 90 days before we checked it. The date on each card is the day of that check.
+  # Heading for groups with no single country.
+  online: Online
+
+cta:
+  title: Do you run a BCH group?
+  subtitle: Send us its link and the date of your last event, and we will check it.
+  action: Tell us about it

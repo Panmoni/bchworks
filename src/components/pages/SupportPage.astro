@@ -6,9 +6,11 @@ import CallToAction from "~/components/widgets/CallToAction.astro";
 import FAQs from "~/components/widgets/FAQs.astro";
 import Hero from "~/components/widgets/Hero.astro";
 import InnerTitle from "~/components/widgets/InnerTitle.astro";
+import { getLocale, type LocaleCode } from "~/i18n/locales";
 import Layout from "~/layouts/PageLayout.astro";
 import type { TranslationState } from "~/utils/l10n";
-import type { PageCopy } from "~/utils/pages";
+import { getPageEntry, type PageCopy } from "~/utils/pages";
+import { getPermalink } from "~/utils/permalinks";
 import { getProjectsByCategory } from "~/utils/projects";
 
 interface Props {
@@ -51,6 +53,15 @@ const financial = await getProjectsByCategory(
 	"support:financial",
 	Astro.currentLocale,
 );
+
+// The /community card uses that page's own words. A locale without the page
+// gets no card, so it never links to a missing route.
+const community = (
+	await getPageEntry(
+		"community",
+		getLocale(Astro.currentLocale).code as LocaleCode,
+	)
+)?.data as PageCopy | undefined;
 ---
 
 <Layout metadata={metadata} translation={translation}>
@@ -65,6 +76,17 @@ const financial = await getProjectsByCategory(
     highlight=""
     items={discussion}
   />
+
+  {
+    community && (
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+        <a class="wb-card wb-card-hover block p-6" href={getPermalink('/community')}>
+          <h3 class="font-heading text-2xl font-extrabold tracking-tight">{community.hero.title}</h3>
+          <p class="mt-2 text-muted">{community.hero.subtitle}</p>
+        </a>
+      </section>
+    )
+  }
 
   <Boxes subtitle={copy.media.subtitle} items={media} />
 
