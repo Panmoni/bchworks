@@ -788,6 +788,13 @@
 		"categories": ["buy:swap"]
 	},
 	{
+		"id": "changoo",
+		"title": "Changoo",
+		"description": "BCH swaps with a live order page.",
+		"url": "https://changoo.io/",
+		"categories": ["buy:swap"]
+	},
+	{
 		"id": "whalesheaven",
 		"title": "WhalesHeaven",
 		"description": "P2P crypto exchange.",
