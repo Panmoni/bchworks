@@ -8,12 +8,11 @@ tags:
   - faster blocks
   - upgrades
   - chips
-author: Cash Marlowe
 metadata:
   title: 'Bloques más rápidos: los bloques de 1 minuto en Bitcoin Cash, explicados'
   description: CHIP-2025-03 llevaría Bitcoin Cash a bloques de 1 minuto en mayo de 2027. Qué cambia, qué no, los argumentos a favor y en contra, y el cierre del 15 de noviembre.
 translation:
-  sourceHash: 2275643202fafab7
+  sourceHash: 593d21806d3a38eb
   status: reviewed
   translator: Claude
   reviewer: George Donnelly
@@ -80,5 +79,3 @@ También es posible un año sin cambios de consenso. BCH ha lanzado una actualiz
 - **Desarrolladores:** los bloqueos temporales existentes conservan su significado. Los contratos nuevos que cuentan bloques deberían contar en la nueva unidad.
 
 Actualizaremos esta publicación cuando se tome la decisión de cierre. Sigue la [página de la actualización de 2027](/upgrades/2027-05-upgrade) para la cuenta regresiva.
-
-*Cash Marlowe es el seudónimo editorial de BCH Works. Editado por George Donnelly.*

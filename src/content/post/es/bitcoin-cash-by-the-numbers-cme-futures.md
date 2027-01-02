@@ -8,12 +8,11 @@ tags:
   - state of bch
   - cme
   - fees
-author: Cash Marlowe
 metadata:
   title: Bitcoin Cash en cifras, antes de los futuros de CME
   description: "CME lista futuros de Bitcoin Cash el 19 de octubre. La cadena que hay debajo, en cifras: comisión mediana de 0,0013\_US$, ~12.000 transacciones al día, 3,9 EH/s y los límites que admitimos."
 translation:
-  sourceHash: 52c4ade6b6ee3935
+  sourceHash: 47d1a35be2261150
   status: reviewed
   translator: Claude
   reviewer: George Donnelly
@@ -92,5 +91,3 @@ Nuestro [directorio](/directory) revisa a diario cada proyecto listado. De 371 p
 **No cambian:** las comisiones, los tiempos de bloque, la capacidad, las actualizaciones ni la posibilidad de que cualquiera envíe BCH. Nada de eso depende de un mercado de futuros.
 
 Si llegaste aquí por los futuros, empieza por [por qué Bitcoin Cash](/bitcoin-cash) y luego [cómo se compara con Bitcoin](/compare/bch-vs-btc). Si quieres comprobar las cifras tú mismo, [consigue una billetera](/onboard) y envía un pago. Cuesta alrededor de una décima de centavo.
-
-*Cash Marlowe es el seudónimo editorial de BCH Works. Editado por George Donnelly.*

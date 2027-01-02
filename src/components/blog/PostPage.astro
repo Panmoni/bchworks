@@ -85,13 +85,12 @@ const postLd = {
 		? { datePublished: post.publishDate.toISOString() }
 		: {}),
 	dateModified: (post.updateDate ?? post.publishDate)?.toISOString(),
-	author: post.author
-		? { "@type": "Person", name: post.author }
-		: {
-				"@type": "Organization",
-				name: "BCH Works",
-				url: "https://bchworks.com",
-			},
+	// Always the organization: the site shows no author names (PAN-174).
+	author: {
+		"@type": "Organization",
+		name: "BCH Works",
+		url: "https://bchworks.com",
+	},
 	publisher: {
 		"@type": "Organization",
 		name: "BCH Works",

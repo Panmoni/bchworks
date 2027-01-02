@@ -8,7 +8,6 @@ tags:
   - faster blocks
   - upgrades
   - chips
-author: Cash Marlowe
 metadata:
   title: "Faster Blocks: 1-Minute Blocks on Bitcoin Cash, Explained"
   description: "CHIP-2025-03 would move Bitcoin Cash to 1-minute blocks in May 2027. What changes, what doesn't, the case for and against, and the 15 November lock-in."
@@ -75,5 +74,3 @@ A year with no consensus change is also possible. BCH has shipped an upgrade eve
 - **Developers:** existing timelocks keep their meaning. New contracts that count blocks should count in the new unit.
 
 We'll update this post when the lock-in decision is made. Follow the [2027 upgrade page](/upgrades/2027-05-upgrade) for the countdown.
-
-*Cash Marlowe is the BCH Works editorial pen name. Edited by George Donnelly.*
