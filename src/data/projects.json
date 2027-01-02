@@ -1965,8 +1965,38 @@
 		"description": "A Telegram group for BCH users & builders in Argentina.",
 		"icon": "https://static.panmoni.com/bitcoincashsite/bcharg.png",
 		"url": "https://t.me/BCHArgentina",
-		"categories": ["build:community"],
-		"verified": "2026-09-26"
+		"categories": ["build:community", "community:group"],
+		"country": "AR",
+		"verified": "2027-01-02"
+	},
+	{
+		"id": "bch-nigeria",
+		"title": "BitcoinCash Nigeria",
+		"description": "BCH workshops, builder sessions and a hub in Jimeta, Nigeria",
+		"icon": "https://images.lumacdn.com/calendars/z8/337bc61c-2688-4647-aed9-896cd3c94bb6",
+		"url": "https://luma.com/BitcoinCash",
+		"categories": ["community:group"],
+		"country": "NG",
+		"verified": "2027-01-02"
+	},
+	{
+		"id": "campus-connect",
+		"title": "Campus Connect",
+		"description": "Student-run BCH workshops and meetups at Nigerian universities",
+		"icon": "https://www.bchcampus.xyz/apple-touch-icon.png",
+		"url": "https://www.bchcampus.xyz/",
+		"categories": ["community:group"],
+		"country": "NG",
+		"verified": "2027-01-02"
+	},
+	{
+		"id": "bch-builders-lab",
+		"title": "BCH Builders Lab",
+		"description": "Online build sessions for people making BCH apps",
+		"icon": "https://www.bchbuilders.online/icon-192.png",
+		"url": "https://www.bchbuilders.online/",
+		"categories": ["build:community", "community:group"],
+		"verified": "2027-01-02"
 	},
 	{
 		"id": "bch-latam",
@@ -2027,32 +2057,35 @@
 		"title": "Bitcoin Cash City",
 		"description": "BCH adoption hub in Townsville, Queensland",
 		"url": "https://bchcity.com/",
-		"categories": ["build:community"],
-		"verified": "2026-09-26"
+		"categories": ["build:community", "community:group"],
+		"country": "AU",
+		"verified": "2027-01-02"
 	},
 	{
 		"id": "bch-global-meetups",
 		"title": "BCH Global Meetups",
 		"description": "Meetup group for Bitcoin Cash events worldwide",
 		"url": "https://www.meetup.com/bch_global_meetups/",
-		"categories": ["build:community"],
-		"verified": "2026-09-26"
+		"categories": ["build:community", "community:group"],
+		"status": "verify"
 	},
 	{
 		"id": "tokyo-bch-meetup",
 		"title": "Tokyo Bitcoin Cash Meetup",
 		"description": "Regular Bitcoin Cash meetup in Tokyo",
 		"url": "https://www.meetup.com/tokyo-bitcoin-cash-meetup-group/",
-		"categories": ["build:community"],
-		"verified": "2026-09-26"
+		"categories": ["build:community", "community:group"],
+		"country": "JP",
+		"verified": "2027-01-02"
 	},
 	{
 		"id": "darmstadt-bch-meetup",
 		"title": "Darmstadt BCH Meetup",
 		"description": "Bi-monthly Bitcoin Cash meetup in Darmstadt",
 		"url": "https://www.meetup.com/darmstadt-bitcoin-cash-bch-monthly-meetup/",
-		"categories": ["build:community"],
-		"verified": "2026-09-26"
+		"categories": ["build:community", "community:group"],
+		"country": "DE",
+		"status": "deprecated"
 	},
 	{
 		"id": "fullstack-cash-api",

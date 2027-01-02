@@ -186,6 +186,7 @@ export const PROJECT_CATEGORIES = [
 	"support:utility",
 	"support:financial",
 	"support:paper",
+	"community:group",
 	"mining",
 	"governance",
 ] as const;
@@ -193,6 +194,7 @@ export const PROJECT_CATEGORIES = [
 const URL_OR_RELATIVE = /^(https?:\/\/|\/)/;
 const HTTPS_URL = /^https?:\/\//;
 const GITHUB_REPO = /^[\w.-]+\/[\w.-]+$/;
+const COUNTRY_CODE = /^[A-Z]{2}$/;
 
 // Every reference entry carries `verified`: the date a person last checked it
 // against its sources. The Freshness badge ages the entry from that date.
@@ -217,6 +219,9 @@ const projectCollection = defineCollection({
 			.partialRecord(z.enum(PROJECT_CATEGORIES), z.enum(["first", "last"]))
 			.optional(),
 		github: z.string().regex(GITHUB_REPO).optional(),
+		// ISO 3166-1 code /community groups a `community:group` entry under.
+		// Leave it out for a group that meets online or in many countries.
+		country: z.string().regex(COUNTRY_CODE).optional(),
 		// Wallet chooser matrix. Only on entries in a wallet category.
 		wallet: z
 			.object({

@@ -9,6 +9,7 @@ import BuildPage from "./BuildPage.astro";
 import BuyPage from "./BuyPage.astro";
 import CashTokensPage from "./CashTokensPage.astro";
 import ChipsIndexPage from "./ChipsIndexPage.astro";
+import CommunityPage from "./CommunityPage.astro";
 import CompareIndexPage from "./CompareIndexPage.astro";
 import ContactPage from "./ContactPage.astro";
 import DirectoryPage from "./DirectoryPage.astro";
@@ -36,6 +37,7 @@ export const LOCALIZED_PAGES = {
 	buy: BuyPage,
 	cashtokens: CashTokensPage,
 	chips: ChipsIndexPage,
+	community: CommunityPage,
 	compare: CompareIndexPage,
 	contact: ContactPage,
 	directory: DirectoryPage,
