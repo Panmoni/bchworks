@@ -3089,15 +3089,6 @@
 	},
 
 	{
-		"id": "bitcoincashsite-yt",
-		"title": "BitcoinCashSite",
-		"description": "BCH livestreams & tutorials.",
-		"icon": "https://static.panmoni.com/bitcoincashsite/youtube.png",
-		"url": "https://www.youtube.com/@RealBitcoinCashSite",
-		"categories": ["support:discussion"],
-		"status": "verify"
-	},
-	{
 		"id": "bch-research",
 		"title": "BitcoinCashResearch.org",
 		"description": "BCH research forum.",

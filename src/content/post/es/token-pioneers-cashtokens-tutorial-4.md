@@ -1454,7 +1454,7 @@ Ahora que tienes estos conocimientos, los próximos pasos consisten en aplicarlo
 
 4. **Participa en la comunidad:** únete a [CashToken Devs](https://t.me/cashtoken_devs), participa en las conversaciones y colabora en proyectos. Tus aportes pueden tener un impacto importante.
 
-5. **Mantente informado:** sigue los últimos avances del ecosistema BCH. Constantemente surgen nuevas herramientas, funciones y mejoras. Sigue a [@BitcoinCashSite](https://twitter.com/bitcoincashsite) y/o suscríbete a [r/BCHCashTokens](https://reddit.com/r/BCHCashTokens).
+5. **Mantente informado:** sigue los últimos avances del ecosistema BCH. Constantemente surgen nuevas herramientas, funciones y mejoras. Sigue a [@bchworks](https://x.com/bchworks) y/o suscríbete a [r/BCHCashTokens](https://reddit.com/r/BCHCashTokens).
 
 <!-- TOC --><a name="support-the-tutorial-series"></a>
 

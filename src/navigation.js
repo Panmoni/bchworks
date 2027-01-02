@@ -139,17 +139,7 @@ export const footerData = (l) => ({
 			href: getPermalink("/privacy-policy"),
 		},
 	],
-	socialLinks: [
-		// { ariaLabel: 'X', icon: 'tabler:brand-x', href: 'https://twitter.com/bitcoincashsite' },
-		// { ariaLabel: 'Telegram', icon: 'tabler:brand-telegram', href: 'https://t.me/bchworks' },
-		// { ariaLabel: 'YouTube', icon: 'tabler:brand-youtube', href: 'https://youtube.com/@RealBitcoinCashSite' },
-		// { ariaLabel: 'Reddit', icon: 'tabler:brand-reddit', href: 'https://www.reddit.com/r/BCHCashTokens/' },
-		// { ariaLabel: 'Instagram', icon: 'tabler:brand-instagram', href: 'https://instagram.com/bitcoincashsite' },
-		// { ariaLabel: 'LinkedIn', icon: 'tabler:brand-linkedin', href: 'https://www.linkedin.com/company/bitcoincashsite/' },
-		// { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: 'https://facebook.com/bitcoincashsite' },
-		// { ariaLabel: 'Github', icon: 'tabler:brand-github', href: 'https://github.com/Panmoni/bitcoincashsite-www' },
-		// { ariaLabel: 'RSS', icon: 'tabler:rss', href: getAsset('/rss.xml') },
-	],
+	socialLinks: [],
 	// HTML: Footer injects it with set:html. The logo and links are params so a
 	// locale can move them; the anchor title is the only translatable attribute.
 	footNote: `

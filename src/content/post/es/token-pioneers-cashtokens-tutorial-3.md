@@ -206,7 +206,6 @@ Como ves, ¡los archivos BCMR son muy fáciles de leer! También puedes usar un 
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "telegram": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
@@ -669,7 +668,6 @@ Una **instantánea de identidad** es simplemente un conjunto de metadatos de ide
         "uris": {
           "icon": "https://www.realbitcoinfam.com/images/rbftoken.png",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53"
@@ -696,7 +694,6 @@ El **historial de identidad** es el conjunto de instantáneas de identidad con m
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "telegram": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
@@ -721,7 +718,6 @@ El **historial de identidad** es el conjunto de instantáneas de identidad con m
         "uris": {
           "icon": "https://www.realbitcoinfam.com/images/rbftoken.png",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53"
@@ -1672,7 +1668,7 @@ XRBF es uno de los tokens fungibles de CashTokens más destacados y con mejor re
 
 ### Recibir novedades
 
-La mejor forma de recibir novedades es seguir a [@BitcoinCashSite](https://twitter.com/bitcoincashsite) en Twitter, [@RealBitcoinCashSite](https://www.youtube.com/@RealBitcoinCashSite) en YouTube y/o [@bchworks](https://t.me/bchworks) en Telegram.
+La mejor forma de recibir novedades es seguir a [@bchworks](https://x.com/bchworks) en X y/o [@bchworks](https://t.me/bchworks) en Telegram.
 
 <!-- TOC --><a name="thank-you"></a>
 

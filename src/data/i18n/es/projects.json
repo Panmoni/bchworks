@@ -2879,15 +2879,6 @@
 			"reviewer": "George Donnelly"
 		}
 	},
-	"bitcoincashsite-yt": {
-		"description": {
-			"text": "Transmisiones en vivo y tutoriales de BCH.",
-			"sourceHash": "a159225f63063a92",
-			"status": "reviewed",
-			"translator": "Claude",
-			"reviewer": "George Donnelly"
-		}
-	},
 	"bch-research": {
 		"description": {
 			"text": "Foro de investigación de BCH.",

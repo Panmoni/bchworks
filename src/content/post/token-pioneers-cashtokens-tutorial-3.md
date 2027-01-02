@@ -201,7 +201,6 @@ As you can see, BCMR files are very easy to read! You can also use a [JSON forma
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "telegram": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
@@ -664,7 +663,6 @@ An **Identity Snapshot** is just a timestamped collection of identity metadata. 
         "uris": {
           "icon": "https://www.realbitcoinfam.com/images/rbftoken.png",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53"
@@ -691,7 +689,6 @@ As you can see, it starts with a timestamp. This is the time at which this metad
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "telegram": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
@@ -716,7 +713,6 @@ As you can see, it starts with a timestamp. This is the time at which this metad
         "uris": {
           "icon": "https://www.realbitcoinfam.com/images/rbftoken.png",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53"
@@ -1667,7 +1663,7 @@ Developers are standing by to assist new builders like yourself in the [Panmoni 
 
 ### Get Updates
 
-The best way to get updates is to follow [@BitcoinCashSite](https://twitter.com/bitcoincashsite) on Twitter, [@RealBitcoinCashSite](https://www.youtube.com/@RealBitcoinCashSite) on YouTube and/or [@bchworks](https://t.me/bchworks) on Telegram.
+The best way to get updates is to follow [@bchworks](https://x.com/bchworks) on X and/or [@bchworks](https://t.me/bchworks) on Telegram.
 
 <!-- TOC --><a name="thank-you"></a>
 

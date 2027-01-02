@@ -1023,7 +1023,7 @@ Si ya terminaste de acuñar tu serie, puedes ir a Cashonize > “MyTokens” y b
 
 Para generar confianza en la comunidad, asegúrate de que tu serie de NFTs tenga un sitio web y de que los nuevos compradores puedan encontrar fácilmente en la página principal el `category` de tu serie de NFTs.
 
-Para dar visibilidad a tu nueva serie de NFTs, tuitea sobre ella y etiqueta a **@BitcoinCashSite** para que pueda retuitearte.
+Para dar visibilidad a tu nueva serie de NFTs, tuitea sobre ella y etiqueta a **@bchworks** para que pueda retuitearte.
 
 <a name="heading-bonus-grab-your-bch-vision-nfts"></a>
 ### Extra: ¡consigue tus NFTs BCH Vision!

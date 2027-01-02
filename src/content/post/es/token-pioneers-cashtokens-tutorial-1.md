@@ -78,7 +78,7 @@ Así que, ¡únete a mí en esta serie de tutoriales de CashTokens “Token Pion
 
 ### Mantente al día
 
-La mejor forma de recibir novedades es seguir a [@BitcoinCashSite](https://twitter.com/bitcoincashsite) en Twitter, [@RealBitcoinCashSite](https://www.youtube.com/@RealBitcoinCashSite) en YouTube y/o [@bchworks](https://t.me/bchworks) en Telegram.
+La mejor forma de recibir novedades es seguir a [@bchworks](https://x.com/bchworks) en X y/o [@bchworks](https://t.me/bchworks) en Telegram.
 
 <a name="heading-what-is-cashtokens"></a>
 
@@ -297,7 +297,6 @@ Aquí tienes un ejemplo de metadatos de BCMR de mi token fungible [“Real Bitco
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53",

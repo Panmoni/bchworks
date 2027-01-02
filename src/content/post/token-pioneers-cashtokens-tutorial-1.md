@@ -73,7 +73,7 @@ So, please join me for this “Token Pioneers” CashTokens tutorial series! It�
 
 ### Get Updates
 
-The best way to get updates is to follow [@BitcoinCashSite](https://twitter.com/bitcoincashsite) on Twitter, [@RealBitcoinCashSite](https://www.youtube.com/@RealBitcoinCashSite) on YouTube and/or [@bchworks](https://t.me/bchworks) on Telegram.
+The best way to get updates is to follow [@bchworks](https://x.com/bchworks) on X and/or [@bchworks](https://t.me/bchworks) on Telegram.
 
 <a name="heading-what-is-cashtokens"></a>
 
@@ -292,7 +292,6 @@ Take a look. It’s very human-readable, I promise. 😊
         "uris": {
           "icon": "ipfs://bafkreiax4h2evyf4g7iuu6kuqkxwez4kvduxayngj5vxmvgrekipevptl4",
           "web": "https://RealBitcoinFam.com",
-          "youtube": "https://www.youtube.com/@RealBitcoinCashSite",
           "support": "https://t.me/Panmoni",
           "twitter": "https://twitter.com/RealBitcoinFam",
           "discord": "https://discord.gg/MaybgkHs53",

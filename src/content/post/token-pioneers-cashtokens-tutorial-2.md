@@ -1018,7 +1018,7 @@ If you’re done minting your series, you can go into Cashonize > “MyTokens”
 
 To build community trust, be sure your NFT series has a website and that new NFT buyers can find the `category` of your NFT series easily on the front page.
 
-To build awareness of your new NFT series, tweet about it and tag **@BitcoinCashSite** so I can RT you.
+To build awareness of your new NFT series, tweet about it and tag **@bchworks** so I can RT you.
 
 <a name="heading-bonus-grab-your-bch-vision-nfts"></a>
 ### Bonus: Grab your BCH Vision NFTs!
